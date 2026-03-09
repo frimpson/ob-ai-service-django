@@ -1,0 +1,46 @@
+# Django specific ignores
+*.log
+*.pot
+*.pyc
+__pycache__/
+local_settings.py
+
+# Ignore the entire virtual environment directory
+venv/
+env/
+
+# Ignore database files
+*.sqlite3
+
+# Ignore media files
+media/
+
+# Ignore static files
+staticfiles/
+
+# Ignore the .env file which may contain sensitive data
+.env
+
+# Ignore compiled files
+*.py[cod]
+*$py.class
+
+# Ignore coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# Ignore Django migrations
+**/migrations/
+
+# Ignore IDE specific files
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace

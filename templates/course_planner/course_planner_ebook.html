@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="{{ language_code|default:'en' }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Noto+Sans+KR:wght@100..900&family=Noto+Sans+Thai:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>{{ course_data.title }}</title>
+    <style>
+        
+      
+        @page {
+            size: A4;
+            margin: 2cm 2.5cm;
+            
+            @top-center {
+                content: "{{ course_data.title }}";
+                font-size: 10pt;
+                color: #666;
+                border-bottom: 1px solid #ddd;
+                padding-bottom: 5pt;
+            }
+            
+            @bottom-center {
+                content: counter(page);
+                font-size: 10pt;
+                color: #666;
+            }
+        }
+        
+        @page :first {
+            @top-center {
+                content: none;
+            }
+        }
+        
+        /* Typography and layout */
+        * {
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-size: 11pt;
+            line-height: 1.6;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            text-align: justify;
+            hyphens: auto;
+        }
+        
+        /* Title page */
+        .title-page {
+            page-break-after: always;
+            text-align: center;
+            padding-top: 3cm;
+        }
+        
+        .main-title {
+            font-size: 28pt;
+            font-weight: bold;
+            margin-bottom: 1.5cm;
+            color: #2c3e50;
+            line-height: 1.3;
+        }
+        
+        .subtitle {
+            font-size: 18pt;
+            font-weight: normal;
+            margin-bottom: 2cm;
+            color: #7f8c8d;
+            font-style: italic;
+        }
+        
+        .course-metadata {
+            margin-top: 1cm;
+            font-size: 11pt;
+            color: #666;
+            text-align: center;
+            max-width: 14cm;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .course-metadata p {
+            margin: 0.3cm 0;
+            line-height: 1.4;
+        }
+        
+        /* Enhanced Thumbnail styling */
+        .course-thumbnail {
+            margin: 1cm auto 1cm auto;
+            text-align: center;
+            page-break-inside: avoid;
+            position: relative;
+        }
+        
+        .course-thumbnail img {
+            max-width: 14cm;
+            max-height: 9cm;
+            width: auto;
+            height: auto;
+            border-radius: 12pt;
+            box-shadow: 0 8pt 24pt rgba(0, 0, 0, 0.2), 0 2pt 8pt rgba(0, 0, 0, 0.1);
+            border: 2pt solid #ffffff;
+            object-fit: cover;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .course-thumbnail::after {
+            content: '';
+            position: absolute;
+            top: -5pt;
+            left: 50%;
+            transform: translateX(-50%);
+            width: calc(100% + 10pt);
+            height: calc(100% + 10pt);
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 15pt;
+            z-index: -1;
+            opacity: 0.1;
+        }
+        
+        .thumbnail-placeholder {
+            width: 14cm;
+            height: 7.5cm;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            border: 3pt solid #ffffff;
+            border-radius: 12pt;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto;
+            color: #ffffff;
+            font-weight: bold;
+            font-size: 18pt;
+            text-shadow: 0 2pt 4pt rgba(0, 0, 0, 0.3);
+            box-shadow: 0 8pt 24pt rgba(0, 0, 0, 0.2), 0 2pt 8pt rgba(0, 0, 0, 0.1);
+            position: relative;
+        }
+        
+        .thumbnail-placeholder::before {
+            content: '📚';
+            font-size: 32pt;
+            margin-bottom: 10pt;
+            display: block;
+        }
+        
+        /* Thumbnail captions */
+        .thumbnail-caption {
+            margin-top: 8pt;
+            font-size: 10pt;
+            color: #6c757d;
+            font-style: italic;
+            text-align: center;
+        }
+        
+        /* Compact Table of Contents */
+        .toc-page {
+            page-break-before: always;
+            page-break-after: always;
+        }
+        
+        .toc-title {
+            font-size: 18pt;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 1cm;
+            color: #2c3e50;
+        }
+        
+        .toc-entry {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 3pt;
+            padding-right: 8pt;
+            line-height: 1.3;
+        }
+        
+        .toc-entry.section {
+            font-weight: bold;
+            margin-top: 8pt;
+            font-size: 11pt;
+            margin-bottom: 2pt;
+        }
+        
+        .toc-entry.lesson {
+            margin-left: 15pt;
+            font-size: 10pt;
+            margin-bottom: 1pt;
+        }
+        
+        .toc-dots {
+            flex-grow: 1;
+            border-bottom: 1px dotted #666;
+            margin: 0 8pt;
+            height: 1em;
+        }
+        
+        .toc-page-num {
+            font-weight: normal;
+            font-size: inherit;
+        }
+        
+        /* Course overview */
+        .course-overview {
+            page-break-before: always;
+            margin-bottom: 2cm;
+        }
+        
+        .overview-title {
+            font-size: 18pt;
+            font-weight: bold;
+            margin-bottom: 1cm;
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10pt;
+        }
+        
+        .intro-narrative {
+            background-color: #f8f9fa;
+            padding: 15pt;
+            border-left: 4px solid #3498db;
+            margin-bottom: 1.5cm;
+            font-style: italic;
+        }
+        
+        .content-section {
+            margin-bottom: 1.5cm;
+        }
+        
+        .content-section h3 {
+            font-size: 14pt;
+            font-weight: bold;
+            color: #34495e;
+            margin-bottom: 10pt;
+        }
+        
+        .content-section p {
+            margin-bottom: 10pt;
+            text-indent: 1.5em;
+        }
+        
+        /* Sections and lessons */
+        .section {
+            page-break-before: always;
+            margin-bottom: 2cm;
+        }
+        
+        .section-title {
+            font-size: 18pt;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 1.5cm;
+            border-bottom: 2px solid #e74c3c;
+            padding-bottom: 10pt;
+        }
+        
+        .lesson {
+            margin-bottom: 2.5cm;
+            page-break-inside: avoid;
+        }
+        
+        .lesson-title {
+            font-size: 14pt;
+            font-weight: bold;
+            color: #34495e;
+            margin-bottom: 1cm;
+        }
+        
+        .lesson-context {
+            background-color: #ecf0f1;
+            padding: 10pt;
+            border-radius: 5pt;
+            margin-bottom: 1cm;
+            font-style: italic;
+        }
+        
+        .lesson-context .label {
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        
+        /* Dialog styling */
+        .dialog-section {
+            margin-bottom: 1.5cm;
+        }
+        
+        .dialog-title {
+            font-size: 12pt;
+            font-weight: bold;
+            font-style: italic;
+            color: #8e44ad;
+            margin-bottom: 10pt;
+        }
+        
+        .dialog-content {
+            background-color: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-radius: 5pt;
+            padding: 15pt;
+            font-size: 10pt;
+            line-height: 1.5;
+        }
+        
+        .dialog-line {
+            margin-bottom: 8pt;
+        }
+        
+        .dialog-line.speaker {
+            margin-left: 0;
+        }
+        
+        .dialog-speaker {
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        
+        .dialog-text {
+            margin-left: 10pt;
+        }
+        
+        .dialog-line.narrative {
+            font-style: italic;
+            color: #666;
+        }
+        
+        /* Lesson content sections */
+        .lesson-content {
+            margin-top: 1.5cm;
+        }
+        
+        .content-subsection {
+            margin-bottom: 1cm;
+        }
+        
+        .subsection-title {
+            font-size: 12pt;
+            font-weight: bold;
+            font-style: italic;
+            color: #27ae60;
+            margin-bottom: 8pt;
+        }
+        
+        /* Lists */
+        .content-list {
+            margin: 10pt 0;
+            padding-left: 0;
+        }
+        
+        .content-list li {
+            margin-bottom: 6pt;
+            list-style: none;
+            position: relative;
+            padding-left: 20pt;
+        }
+        
+        .content-list li::before {
+            content: "•";
+            color: #3498db;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        
+        /* Vocabulary items */
+        .vocab-item {
+            margin-bottom: 10pt;
+            padding: 8pt;
+            background-color: #f8f9fa;
+            border-left: 3px solid #3498db;
+        }
+        
+        .vocab-word {
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        
+        .vocab-definition {
+            margin-left: 10pt;
+        }
+        
+        .vocab-example {
+            margin-left: 10pt;
+            font-style: italic;
+            color: #666;
+        }
+        
+        /* Phrases */
+        .phrase-item {
+            margin-bottom: 10pt;
+            padding: 8pt;
+            background-color: #fef9e7;
+            border-left: 3px solid #f39c12;
+        }
+        
+        .phrase-text {
+            font-weight: bold;
+            color: #e67e22;
+        }
+        
+        .phrase-meaning {
+            margin-left: 10pt;
+        }
+        
+        .phrase-usage {
+            margin-left: 10pt;
+            font-style: italic;
+            color: #666;
+        }
+        
+        /* Grammar focus */
+        .grammar-item {
+            margin-bottom: 15pt;
+            padding: 10pt;
+            background-color: #eaf2f8;
+            border-left: 3px solid #2980b9;
+        }
+        
+        .grammar-concept {
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 5pt;
+        }
+        
+        .grammar-explanation {
+            margin-bottom: 8pt;
+        }
+        
+        .grammar-examples {
+            margin-left: 15pt;
+        }
+        
+        .grammar-examples li {
+            font-style: italic;
+            color: #555;
+        }
+        
+        /* Time estimates */
+        .time-estimates {
+            background-color: #e8f5e8;
+            padding: 10pt;
+            border-radius: 5pt;
+            margin-bottom: 1cm;
+        }
+        
+        .time-estimates .subsection-title {
+            color: #27ae60;
+        }
+        
+        /* Practice activities */
+        .activity-item {
+            margin-bottom: 15pt;
+            padding: 10pt;
+            background-color: #fff3cd;
+            border-left: 3px solid #ffc107;
+        }
+        
+        .activity-title {
+            font-weight: bold;
+            color: #856404;
+            margin-bottom: 5pt;
+        }
+        
+        .activity-description {
+            margin-bottom: 8pt;
+        }
+        
+        .activity-instructions {
+            margin-left: 15pt;
+        }
+        
+        .activity-instructions li {
+            margin-bottom: 3pt;
+        }
+        
+        /* Additional dialogs */
+        .additional-dialog {
+            margin-bottom: 1.5cm;
+            padding: 15pt;
+            border: 1px solid #dee2e6;
+            border-radius: 5pt;
+            background-color: #f8f9fa;
+        }
+        
+        /* Enhanced Lesson thumbnails */
+        .lesson-thumbnail {
+            margin: 1.5cm auto 1cm auto;
+            text-align: center;
+            page-break-inside: avoid;
+            position: relative;
+        }
+        
+        .lesson-thumbnail img {
+            max-width: 12cm;
+            max-height: 8cm;
+            width: auto;
+            height: auto;
+            border-radius: 10pt;
+            box-shadow: 0 6pt 18pt rgba(0, 0, 0, 0.15), 0 2pt 6pt rgba(0, 0, 0, 0.1);
+            border: 2pt solid #ffffff;
+            object-fit: cover;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .lesson-thumbnail::after {
+            content: '';
+            position: absolute;
+            top: -3pt;
+            left: 50%;
+            transform: translateX(-50%);
+            width: calc(100% + 6pt);
+            height: calc(100% + 6pt);
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            border-radius: 12pt;
+            z-index: -1;
+            opacity: 0.08;
+        }
+        
+        .lesson-thumbnail-placeholder {
+            width: 12cm;
+            height: 6cm;
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 50%, #a8edea 100%);
+            border: 2pt solid #ffffff;
+            border-radius: 10pt;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto;
+            color: #ffffff;
+            font-weight: bold;
+            font-size: 14pt;
+            text-shadow: 0 2pt 4pt rgba(0, 0, 0, 0.2);
+            box-shadow: 0 6pt 18pt rgba(0, 0, 0, 0.15), 0 2pt 6pt rgba(0, 0, 0, 0.1);
+        }
+        
+        .lesson-thumbnail-placeholder::before {
+            content: '🎯';
+            font-size: 24pt;
+            margin-bottom: 8pt;
+            display: block;
+        }
+        
+        .additional-dialog-title {
+            font-weight: bold;
+            color: #6c757d;
+            margin-bottom: 10pt;
+        }
+        
+        .focus-points {
+            margin-top: 10pt;
+            padding: 8pt;
+            background-color: #e9ecef;
+            border-radius: 3pt;
+        }
+        
+        .focus-points .label {
+            font-weight: bold;
+            color: #495057;
+        }
+        
+        /* Utility classes */
+        .page-break {
+            page-break-before: always;
+        }
+        
+        .no-break {
+            page-break-inside: avoid;
+        }
+        
+        .text-center {
+            text-align: center;
+        }
+        
+        .text-italic {
+            font-style: italic;
+        }
+        
+        .text-bold {
+            font-weight: bold;
+        }
+        
+        .margin-bottom {
+            margin-bottom: 1cm;
+        }
+        
+        /* Print optimizations */
+        @media print {
+            .page-break {
+                page-break-before: always;
+            }
+            
+            .no-break {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Title Page -->
+    <div class="title-page">
+        <h1 class="main-title">{{ course_data.title }}</h1>
+        
+        <!-- {% if course_data.learningGoal %}
+        <div class="subtitle">
+            {{ course_data.learningGoal }}
+        </div>
+        {% endif %} -->
+        
+        <!-- Course Thumbnail (render only when provided) -->
+        {% if course_data.thumbnail %}
+        <div class="course-thumbnail">
+            <img src="{{ course_data.thumbnail }}" alt="{{ course_data.title }} Thumbnail" />
+            <div class="thumbnail-caption">{{ course_data.title }}</div>
+        </div>
+        {% endif %}
+        
+        <div class="course-metadata">
+            {% if course_info.level %}
+            <p><strong>Level:</strong> {{ course_info.level }}</p>
+            {% endif %}
+            {% if course_info.courseLanguageName %}
+            <p><strong>Target Language:</strong> {{ course_info.courseLanguageName }}</p>
+            {% endif %}
+            {% if course_info.instructionalLanguageName %}
+            <p><strong>Instruction Language:</strong> {{ course_info.instructionalLanguageName }}</p>
+            {% endif %}
+            {% if course_data.targetProfile %}
+            <p><strong>Target Audience:</strong> {{ course_data.targetProfile }}</p>
+            {% endif %}
+        </div>
+    </div>
+    
+    <!-- Compact Table of Contents -->
+    <!-- <div class="toc-page">
+        <h2 class="toc-title">{{ translations.course_planner.table_of_contents|default:"Table of Contents" }}</h2>
+        
+        <div class="toc-entry section">
+            <span>{{ translations.course_planner.course_overview|default:"Course Overview" }}</span>
+            <span class="toc-dots"></span>
+            <span class="toc-page-num">3</span>
+        </div>
+        
+        {% for section in sections %}
+        <div class="toc-entry section">
+            <span>{{ section.section_number }}. {{ section.title }}</span>
+            <span class="toc-dots"></span>
+            <span class="toc-page-num">{{ forloop.counter|add:3 }}</span>
+        </div>
+        
+        {% for lesson in section.lessons %}
+        <div class="toc-entry lesson">
+            <span>{{ lesson.lesson_number }} {{ lesson.title }}</span>
+            <span class="toc-dots"></span>
+            <span class="toc-page-num">{{ forloop.parentloop.counter|add:3 }}</span>
+        </div>
+        {% endfor %}
+        {% endfor %}
+    </div> -->
+    
+    <!-- Course Overview -->
+    <div class="course-overview">
+        <h2 class="overview-title">{{ translations.course_planner.course_overview|default:"Course Overview" }}</h2>
+        
+        {% if course_data.introductionVideoNarrative %}
+        <div class="intro-narrative">
+            <h3>{{ translations.course_planner.introduction_video_narrative|default:"Introduction" }}</h3>
+            <p>{{ course_data.introductionVideoNarrative }}</p>
+        </div>
+        {% endif %}
+        
+        {% if course_data.learningGoal %}
+        <div class="content-section">
+            <h3>{{ translations.course_planner.learning_goal|default:"Learning Goal" }}</h3>
+            <p>{{ course_data.learningGoal }}</p>
+        </div>
+        {% endif %}
+
+        {% for item in content_items %}
+        <div class="content-section">
+            <h3>{{ item.title }}</h3>
+            <p>{{ item.description }}</p>
+        </div>
+        {% endfor %}
+    </div>
+    
+    <!-- Sections and Lessons -->
+    {% for section in sections %}
+    <div class="section">
+        <h2 class="section-title">{{ section.section_number }}. {{ section.title }}</h2>
+        
+        {% for lesson in section.lessons %}
+        <div class="lesson no-break">
+            <h3 class="lesson-title">{{ lesson.lesson_number }} {{ lesson.title }}</h3>
+            
+            {% if lesson.context %}
+            <div class="lesson-context">
+                <span class="label">{{ translations.course_planner.context|default:"Context" }}:</span>
+                {{ lesson.context }}
+            </div>
+            {% endif %}
+            
+            {% if lesson.processed_dialog %}
+            <div class="dialog-section">
+                <h4 class="dialog-title">{{ translations.course_planner.dialog|default:"Dialog" }}:</h4>
+                <div class="dialog-content">
+                    {% for dialog_line in lesson.processed_dialog %}
+                    {% if dialog_line.type == 'speaker' %}
+                    <div class="dialog-line speaker">
+                        <span class="dialog-speaker">{{ dialog_line.speaker }}:</span>
+                        <span class="dialog-text">{{ dialog_line.text }}</span>
+                    </div>
+                    {% else %}
+                    <div class="dialog-line narrative">
+                        {{ dialog_line.text }}
+                    </div>
+                    {% endif %}
+                    {% endfor %}
+                </div>
+            </div>
+            {% endif %}
+            
+            <!-- Lesson Thumbnail -->
+            {% if lesson.thumbnail %}
+            <div class="lesson-thumbnail">
+                <img src="{{ lesson.thumbnail }}" alt="{{ lesson.title }} Image" />
+                <div class="thumbnail-caption">{{ lesson.title }}</div>
+            </div>
+            {% endif %}
+            
+            {% if lesson.processed_content %}
+            <div class="lesson-content">
+                
+                <!-- Time Estimates -->
+                {% if lesson.processed_content.estimatedLiveLessonTimeHours or lesson.processed_content.estimatedOnlineStudyTimeHours %}
+                <div class="content-subsection time-estimates">
+                    <h4 class="subsection-title">{{ translations.course_planner.time_estimates|default:"Time Estimates" }}</h4>
+                    <ul class="content-list">
+                        {% if lesson.processed_content.estimatedLiveLessonTimeHours %}
+                        <li>{{ translations.course_planner.live_lesson_time|default:"Live Lesson Time" }}: {{ lesson.processed_content.estimatedLiveLessonTimeHours }} hours</li>
+                        {% endif %}
+                        {% if lesson.processed_content.estimatedOnlineStudyTimeHours %}
+                        <li>{{ translations.course_planner.online_study_time|default:"Online Study Time" }}: {{ lesson.processed_content.estimatedOnlineStudyTimeHours }} hours</li>
+                        {% endif %}
+                    </ul>
+                </div>
+                {% endif %}
+                
+                <!-- Learning Objectives -->
+                {% if lesson.processed_content.lessonObjectives %}
+                <div class="content-subsection">
+                    <h4 class="subsection-title">{{ translations.course_planner.lesson_objectives|default:"Learning Objectives" }}</h4>
+                    <ul class="content-list">
+                        {% for objective in lesson.processed_content.lessonObjectives %}
+                        <li>{{ objective }}</li>
+                        {% endfor %}
+                    </ul>
+                </div>
+                {% endif %}
+                
+                <!-- Key Vocabulary -->
+                {% if lesson.processed_content.keyVocabulary %}
+                <div class="content-subsection">
+                    <h4 class="subsection-title">{{ translations.course_planner.key_vocabulary|default:"Key Vocabulary" }}</h4>
+                    {% for vocab in lesson.processed_content.keyVocabulary %}
+                    <div class="vocab-item">
+                        <div class="vocab-word">{{ vocab.word }}</div>
+                        {% if vocab.definition %}
+                        <div class="vocab-definition">{{ vocab.definition }}</div>
+                        {% endif %}
+                        {% if vocab.example %}
+                        <div class="vocab-example">{{ translations.course_planner.example|default:"Example" }}: {{ vocab.example }}</div>
+                        {% endif %}
+                    </div>
+                    {% endfor %}
+                </div>
+                {% endif %}
+                
+                <!-- Essential Phrases -->
+                {% if lesson.processed_content.essentialPhrases %}
+                <div class="content-subsection">
+                    <h4 class="subsection-title">{{ translations.course_planner.essential_phrases|default:"Essential Phrases" }}</h4>
+                    {% for phrase in lesson.processed_content.essentialPhrases %}
+                    <div class="phrase-item">
+                        <div class="phrase-text">"{{ phrase.phrase }}"</div>
+                        {% if phrase.meaning %}
+                        <div class="phrase-meaning">{{ phrase.meaning }}</div>
+                        {% endif %}
+                        {% if phrase.usage %}
+                        <div class="phrase-usage">{{ translations.course_planner.usage|default:"Usage" }}: {{ phrase.usage }}</div>
+                        {% endif %}
+                    </div>
+                    {% endfor %}
+                </div>
+                {% endif %}
+                
+                <!-- Grammar Focus -->
+                {% if lesson.processed_content.grammarFocus %}
+                <div class="content-subsection">
+                    <h4 class="subsection-title">{{ translations.course_planner.grammar_focus|default:"Grammar Focus" }}</h4>
+                    {% for grammar in lesson.processed_content.grammarFocus %}
+                    <div class="grammar-item">
+                        <div class="grammar-concept">{{ grammar.concept }}</div>
+                        {% if grammar.explanation %}
+                        <div class="grammar-explanation">{{ grammar.explanation }}</div>
+                        {% endif %}
+                        {% if grammar.realLifeExamples %}
+                        <div class="grammar-examples">
+                            <ul class="content-list">
+                                {% for example in grammar.realLifeExamples %}
+                                <li>{{ example }}</li>
+                                {% endfor %}
+                            </ul>
+                        </div>
+                        {% endif %}
+                    </div>
+                    {% endfor %}
+                </div>
+                {% endif %}
+                
+                <!-- Language Tips -->
+                {% if lesson.processed_content.languageTips %}
+                <div class="content-subsection">
+                    <h4 class="subsection-title">{{ translations.course_planner.language_tips|default:"Language Tips" }}</h4>
+                    <ul class="content-list">
+                        {% for tip in lesson.processed_content.languageTips %}
+                        <li>{{ tip }}</li>
+                        {% endfor %}
+                    </ul>
+                </div>
+                {% endif %}
+                
+                <!-- Practice Activities -->
+                {% if lesson.processed_content.onlineContentAndPracticeActivities.practiceActivities %}
+                <div class="content-subsection">
+                    <h4 class="subsection-title">{{ translations.course_planner.online_content_and_practice_activities|default:"Practice Activities" }}</h4>
+                    {% for activity in lesson.processed_content.onlineContentAndPracticeActivities.practiceActivities %}
+                    <div class="activity-item">
+                        <div class="activity-title">{{ activity.title }}</div>
+                        {% if activity.description %}
+                        <div class="activity-description">{{ activity.description }}</div>
+                        {% endif %}
+                        {% if activity.instructions %}
+                        <div class="activity-instructions">
+                            <ol>
+                                {% for instruction in activity.instructions %}
+                                <li>{{ instruction }}</li>
+                                {% endfor %}
+                            </ol>
+                        </div>
+                        {% endif %}
+                    </div>
+                    {% endfor %}
+                </div>
+                {% endif %}
+                
+                <!-- Additional Dialogs -->
+                {% if lesson.processed_content.originalDialogs %}
+                <div class="content-subsection">
+                    <h4 class="subsection-title">{{ translations.course_planner.additional_dialogs|default:"Additional Dialogs" }}</h4>
+                    {% for dialog in lesson.processed_content.originalDialogs %}
+                    <div class="additional-dialog">
+                        {% if dialog.title %}
+                        <div class="additional-dialog-title">{{ dialog.title }}</div>
+                        {% endif %}
+                        {% if dialog.context %}
+                        <div class="lesson-context">
+                            <span class="label">{{ translations.course_planner.context|default:"Context" }}:</span>
+                            {{ dialog.context }}
+                        </div>
+                        {% endif %}
+                        {% if dialog.processed_content %}
+                        <div class="dialog-content">
+                            {% for dialog_line in dialog.processed_content %}
+                            {% if dialog_line.type == 'speaker' %}
+                            <div class="dialog-line speaker">
+                                <span class="dialog-speaker">{{ dialog_line.speaker }}:</span>
+                                <span class="dialog-text">{{ dialog_line.text }}</span>
+                            </div>
+                            {% else %}
+                            <div class="dialog-line narrative">{{ dialog_line.text }}</div>
+                            {% endif %}
+                            {% endfor %}
+                        </div>
+                        {% endif %}
+                        {% if dialog.focusPoints %}
+                        <div class="focus-points">
+                            <span class="label">{{ translations.course_planner.focus_points|default:"Focus Points" }}:</span>
+                            {{ dialog.focusPoints|join:", " }}
+                        </div>
+                        {% endif %}
+                    </div>
+                    {% endfor %}
+                </div>
+                {% endif %}
+                
+            </div>
+            {% endif %}
+        </div>
+        {% endfor %}
+    </div>
+    {% endfor %}
+</body>
+</html>

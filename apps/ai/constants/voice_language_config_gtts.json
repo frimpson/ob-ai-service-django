@@ -1,0 +1,4847 @@
+{
+  "af": {
+    "male": [],
+    "female": [
+      {
+        "voice_id": "af-ZA-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "af-ZA",
+        "provider": "google"
+      }
+    ]
+  },
+  "ar": {
+    "male": [
+      {
+        "voice_id": "ar-XA-Chirp3-HD-Algenib",
+        "name": "Chirp3 HD Algenib",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "ar-XA",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "ar-XA-Chirp3-HD-Callirrhoe",
+        "name": "Chirp3 HD Callirrhoe",
+        "gender": "female",
+        "voice": "neural",
+        "language_code": "ar-XA",
+        "provider": "google"
+      }
+    ]
+  },
+  "eu": {
+    "male": [],
+    "female": [
+      {
+        "voice_id": "eu-ES-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "eu-ES",
+        "provider": "google"
+      }
+    ]
+  },
+  "bn": {
+    "male": [
+      {
+        "voice_id": "bn-IN-Standard-B",
+        "name": "Standard B",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "bn-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "bn-IN-Standard-D",
+        "name": "Standard D",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "bn-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "bn-IN-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "bn-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "bn-IN-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "bn-IN",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "bn-IN-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "bn-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "bn-IN-Standard-C",
+        "name": "Standard C",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "bn-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "bn-IN-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "bn-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "bn-IN-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "bn-IN",
+        "provider": "google"
+      }
+    ]
+  },
+  "bg": {
+    "male": [],
+    "female": [
+      {
+        "voice_id": "bg-BG-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "bg-BG",
+        "provider": "google"
+      }
+    ]
+  },
+  "ca": {
+    "male": [],
+    "female": [
+      {
+        "voice_id": "ca-ES-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "ca-ES",
+        "provider": "google"
+      }
+    ]
+  },
+  "yue": {
+    "male": [
+      {
+        "voice_id": "yue-HK-Standard-B",
+        "name": "Standard B",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "yue-HK",
+        "provider": "google"
+      },
+      {
+        "voice_id": "yue-HK-Standard-D",
+        "name": "Standard D",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "yue-HK",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "yue-HK-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "yue-HK",
+        "provider": "google"
+      },
+      {
+        "voice_id": "yue-HK-Standard-C",
+        "name": "Standard C",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "yue-HK",
+        "provider": "google"
+      }
+    ]
+  },
+  "cs": {
+    "male": [],
+    "female": [
+      {
+        "voice_id": "cs-CZ-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "cs-CZ",
+        "provider": "google"
+      },
+      {
+        "voice_id": "cs-CZ-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "cs-CZ",
+        "provider": "google"
+      }
+    ]
+  },
+  "da": {
+    "male": [
+      {
+        "voice_id": "da-DK-Standard-C",
+        "name": "Standard C",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "da-DK",
+        "provider": "google"
+      },
+      {
+        "voice_id": "da-DK-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "da-DK",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "da-DK-Neural2-D",
+        "name": "Neural2 D",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "da-DK",
+        "provider": "google"
+      },
+      {
+        "voice_id": "da-DK-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "da-DK",
+        "provider": "google"
+      },
+      {
+        "voice_id": "da-DK-Standard-D",
+        "name": "Standard D",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "da-DK",
+        "provider": "google"
+      },
+      {
+        "voice_id": "da-DK-Standard-E",
+        "name": "Standard E",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "da-DK",
+        "provider": "google"
+      },
+      {
+        "voice_id": "da-DK-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "da-DK",
+        "provider": "google"
+      },
+      {
+        "voice_id": "da-DK-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "da-DK",
+        "provider": "google"
+      },
+      {
+        "voice_id": "da-DK-Wavenet-E",
+        "name": "Wavenet E",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "da-DK",
+        "provider": "google"
+      }
+    ]
+  },
+  "nl": {
+    "male": [
+      {
+        "voice_id": "nl-BE-Standard-B",
+        "name": "Standard B",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "nl-BE",
+        "provider": "google"
+      },
+      {
+        "voice_id": "nl-BE-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "nl-BE",
+        "provider": "google"
+      },
+      {
+        "voice_id": "nl-NL-Standard-B",
+        "name": "Standard B",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "nl-NL",
+        "provider": "google"
+      },
+      {
+        "voice_id": "nl-NL-Standard-C",
+        "name": "Standard C",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "nl-NL",
+        "provider": "google"
+      },
+      {
+        "voice_id": "nl-NL-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "nl-NL",
+        "provider": "google"
+      },
+      {
+        "voice_id": "nl-NL-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "nl-NL",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "nl-BE-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "nl-BE",
+        "provider": "google"
+      },
+      {
+        "voice_id": "nl-BE-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "nl-BE",
+        "provider": "google"
+      },
+      {
+        "voice_id": "nl-NL-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "nl-NL",
+        "provider": "google"
+      },
+      {
+        "voice_id": "nl-NL-Standard-D",
+        "name": "Standard D",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "nl-NL",
+        "provider": "google"
+      },
+      {
+        "voice_id": "nl-NL-Standard-E",
+        "name": "Standard E",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "nl-NL",
+        "provider": "google"
+      },
+      {
+        "voice_id": "nl-NL-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "nl-NL",
+        "provider": "google"
+      },
+      {
+        "voice_id": "nl-NL-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "nl-NL",
+        "provider": "google"
+      },
+      {
+        "voice_id": "nl-NL-Wavenet-E",
+        "name": "Wavenet E",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "nl-NL",
+        "provider": "google"
+      }
+    ]
+  },
+  "en": {
+    "male": [
+      {
+        "voice_id": "en-AU-Neural2-B",
+        "name": "AU Oliver",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-AU",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-AU-Neural2-D",
+        "name": "AU Jack",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-AU",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-AU-News-G",
+        "name": "AU Hudson",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-AU",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-AU-Polyglot-1",
+        "name": "AU Luca",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-AU",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-AU-Wavenet-B",
+        "name": "AU Noah",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-AU",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-AU-Wavenet-D",
+        "name": "AU Henry",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-AU",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-Neural2-B",
+        "name": "UK Harry",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-Neural2-D",
+        "name": "UK George",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-News-J",
+        "name": "UK Arthur",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-News-K",
+        "name": "UK Oscar",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-News-L",
+        "name": "UK Archie",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-News-M",
+        "name": "UK Leo",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-Studio-B",
+        "name": "UK William",
+        "gender": "male",
+        "voice": "studio",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-Wavenet-B",
+        "name": "UK Thomas",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-Wavenet-D",
+        "name": "UK James",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-IN-Neural2-B",
+        "name": "IN Rohan",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-IN-Wavenet-B",
+        "name": "IN Arjun",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-IN-Wavenet-C",
+        "name": "IN Kabir",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-US-Casual-K",
+        "name": "US Kyle",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-US-Journey-D",
+        "name": "US David",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-US-Neural2-A",
+        "name": "US Liam",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-US-Neural2-D",
+        "name": "US Noah",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-US-Neural2-I",
+        "name": "US Ethan",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-US-Neural2-J",
+        "name": "US Mason",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-US-News-N",
+        "name": "US Logan",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-US-Polyglot-1",
+        "name": "US Gabriel",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-US-Standard-B",
+        "name": "US Standard Ben",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "en-US",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "en-AU-Neural2-C",
+        "name": "AU Isla",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-AU",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-AU-News-E",
+        "name": "AU Amelia",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-AU",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-AU-News-F",
+        "name": "AU Mia",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-AU",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-AU-Wavenet-A",
+        "name": "AU Ava",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-AU",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-AU-Wavenet-C",
+        "name": "AU Chloe",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-AU",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-Neural2-A",
+        "name": "UK Olivia",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-Neural2-C",
+        "name": "UK Lily",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-Neural2-F",
+        "name": "UK Sophie",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-News-G",
+        "name": "UK Emily",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-News-H",
+        "name": "UK Grace",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-News-I",
+        "name": "UK Poppy",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-Wavenet-A",
+        "name": "UK Jessica",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-Wavenet-C",
+        "name": "UK Evie",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-Wavenet-F",
+        "name": "UK Ella",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-IN-Neural2-A",
+        "name": "IN Ananya",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-IN-Wavenet-A",
+        "name": "IN Priya",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-US-Journey-F",
+        "name": "US Isabella",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-US-Journey-O",
+        "name": "US Sophia",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-US-Neural2-C",
+        "name": "US Emma",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-US-Neural2-E",
+        "name": "US Evelyn",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-US-Neural2-F",
+        "name": "US Harper",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-US-Neural2-G",
+        "name": "US Abigail",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-US-Neural2-H",
+        "name": "US Elizabeth",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-US-News-K",
+        "name": "US Miriam",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-US",
+        "provider": "google"
+      }
+    ]
+  },
+  "en-US": {
+    "male": [
+      {
+        "voice_id": "en-US-Casual-K",
+        "name": "Casual K",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-US-Journey-D",
+        "name": "Journey D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-US-Neural2-A",
+        "name": "Neural2 A",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-US-Neural2-D",
+        "name": "Neural2 D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-US-Neural2-I",
+        "name": "Neural2 I",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-US-Neural2-J",
+        "name": "Neural2 J",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-US-News-N",
+        "name": "News N",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-US-Polyglot-1",
+        "name": "Polyglot 1",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-US-Standard-B",
+        "name": "Standard B",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "en-US",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "en-US-Journey-F",
+        "name": "Journey F",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-US-Journey-O",
+        "name": "Journey O",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-US-Neural2-C",
+        "name": "Neural2 C",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-US-Neural2-E",
+        "name": "Neural2 E",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-US-Neural2-F",
+        "name": "Neural2 F",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-US-Neural2-G",
+        "name": "Neural2 G",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-US-Neural2-H",
+        "name": "Neural2 H",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-US-News-K",
+        "name": "News K",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-US",
+        "provider": "google"
+      }
+    ]
+  },
+  "en-GB": {
+    "male": [
+      {
+        "voice_id": "en-GB-Neural2-B",
+        "name": "Neural2 B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-Neural2-D",
+        "name": "Neural2 D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-News-J",
+        "name": "News J",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-News-K",
+        "name": "News K",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-News-L",
+        "name": "News L",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-News-M",
+        "name": "News M",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-Studio-B",
+        "name": "Studio B",
+        "gender": "male",
+        "voice": "studio",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "en-GB-Neural2-A",
+        "name": "Neural2 A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-Neural2-C",
+        "name": "Neural2 C",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-Neural2-F",
+        "name": "Neural2 F",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-News-G",
+        "name": "News G",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-News-H",
+        "name": "News H",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-News-I",
+        "name": "News I",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-GB-Wavenet-F",
+        "name": "Wavenet F",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-GB",
+        "provider": "google"
+      }
+    ]
+  },
+  "en-AU": {
+    "male": [
+      {
+        "voice_id": "en-AU-Neural2-B",
+        "name": "Neural2 B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-AU",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-AU-Neural2-D",
+        "name": "Neural2 D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-AU",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-AU-News-G",
+        "name": "News G",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-AU",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-AU-Polyglot-1",
+        "name": "Polyglot 1",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-AU",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-AU-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-AU",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-AU-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "en-AU",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "en-AU-Neural2-A",
+        "name": "Neural2 A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-AU",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-AU-Neural2-C",
+        "name": "Neural2 C",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-AU",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-AU-News-E",
+        "name": "News E",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-AU",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-AU-News-F",
+        "name": "News F",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-AU",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-AU-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-AU",
+        "provider": "google"
+      },
+      {
+        "voice_id": "en-AU-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "en-AU",
+        "provider": "google"
+      }
+    ]
+  },
+  "fil": {
+    "male": [
+      {
+        "voice_id": "fil-PH-Standard-C",
+        "name": "Standard C",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "fil-PH",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fil-PH-Standard-D",
+        "name": "Standard D",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "fil-PH",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fil-PH-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "fil-PH",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fil-PH-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "fil-PH",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fil-ph-Neural2-D",
+        "name": "Neural2 D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "fil-PH",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "fil-PH-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "fil-PH",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fil-PH-Standard-B",
+        "name": "Standard B",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "fil-PH",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fil-PH-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "fil-PH",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fil-PH-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "fil-PH",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fil-ph-Neural2-A",
+        "name": "Neural2 A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "fil-PH",
+        "provider": "google"
+      }
+    ]
+  },
+  "fi": {
+    "male": [],
+    "female": [
+      {
+        "voice_id": "fi-FI-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "fi-FI",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fi-FI-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "fi-FI",
+        "provider": "google"
+      }
+    ]
+  },
+  "fr": {
+    "male": [
+      {
+        "voice_id": "fr-CA-Neural2-B",
+        "name": "Neural2 B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "fr-CA",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fr-CA-Neural2-D",
+        "name": "Neural2 D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "fr-CA",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fr-CA-Standard-B",
+        "name": "Standard B",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "fr-CA",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fr-CA-Standard-D",
+        "name": "Standard D",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "fr-CA",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fr-CA-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "fr-CA",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fr-CA-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "fr-CA",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fr-FR-Neural2-B",
+        "name": "Neural2 B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "fr-FR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fr-FR-Neural2-D",
+        "name": "Neural2 D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "fr-FR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fr-FR-Polyglot-1",
+        "name": "Polyglot 1",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "fr-FR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fr-FR-Standard-B",
+        "name": "Standard B",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "fr-FR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fr-FR-Standard-D",
+        "name": "Standard D",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "fr-FR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fr-FR-Studio-D",
+        "name": "Studio D",
+        "gender": "male",
+        "voice": "studio",
+        "language_code": "fr-FR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fr-FR-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "fr-FR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fr-FR-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "fr-FR",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "fr-CA-Neural2-A",
+        "name": "Neural2 A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "fr-CA",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fr-CA-Neural2-C",
+        "name": "Neural2 C",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "fr-CA",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fr-CA-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "fr-CA",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fr-CA-Standard-C",
+        "name": "Standard C",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "fr-CA",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fr-CA-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "fr-CA",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fr-CA-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "fr-CA",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fr-FR-Neural2-A",
+        "name": "Neural2 A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "fr-FR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fr-FR-Neural2-C",
+        "name": "Neural2 C",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "fr-FR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fr-FR-Neural2-E",
+        "name": "Neural2 E",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "fr-FR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fr-FR-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "fr-FR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fr-FR-Standard-C",
+        "name": "Standard C",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "fr-FR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fr-FR-Standard-E",
+        "name": "Standard E",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "fr-FR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fr-FR-Studio-A",
+        "name": "Studio A",
+        "gender": "female",
+        "voice": "studio",
+        "language_code": "fr-FR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fr-FR-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "fr-FR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fr-FR-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "fr-FR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "fr-FR-Wavenet-E",
+        "name": "Wavenet E",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "fr-FR",
+        "provider": "google"
+      }
+    ]
+  },
+  "gl": {
+    "male": [],
+    "female": [
+      {
+        "voice_id": "gl-ES-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "gl-ES",
+        "provider": "google"
+      }
+    ]
+  },
+  "de": {
+    "male": [
+      {
+        "voice_id": "de-DE-Neural2-B",
+        "name": "Neural2 B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "de-DE",
+        "provider": "google"
+      },
+      {
+        "voice_id": "de-DE-Neural2-D",
+        "name": "Neural2 D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "de-DE",
+        "provider": "google"
+      },
+      {
+        "voice_id": "de-DE-Polyglot-1",
+        "name": "Polyglot 1",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "de-DE",
+        "provider": "google"
+      },
+      {
+        "voice_id": "de-DE-Standard-B",
+        "name": "Standard B",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "de-DE",
+        "provider": "google"
+      },
+      {
+        "voice_id": "de-DE-Standard-D",
+        "name": "Standard D",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "de-DE",
+        "provider": "google"
+      },
+      {
+        "voice_id": "de-DE-Standard-E",
+        "name": "Standard E",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "de-DE",
+        "provider": "google"
+      },
+      {
+        "voice_id": "de-DE-Studio-B",
+        "name": "Studio B",
+        "gender": "male",
+        "voice": "studio",
+        "language_code": "de-DE",
+        "provider": "google"
+      },
+      {
+        "voice_id": "de-DE-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "de-DE",
+        "provider": "google"
+      },
+      {
+        "voice_id": "de-DE-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "de-DE",
+        "provider": "google"
+      },
+      {
+        "voice_id": "de-DE-Wavenet-E",
+        "name": "Wavenet E",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "de-DE",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "de-DE-Neural2-A",
+        "name": "Neural2 A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "de-DE",
+        "provider": "google"
+      },
+      {
+        "voice_id": "de-DE-Neural2-C",
+        "name": "Neural2 C",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "de-DE",
+        "provider": "google"
+      },
+      {
+        "voice_id": "de-DE-Neural2-F",
+        "name": "Neural2 F",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "de-DE",
+        "provider": "google"
+      },
+      {
+        "voice_id": "de-DE-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "de-DE",
+        "provider": "google"
+      },
+      {
+        "voice_id": "de-DE-Standard-C",
+        "name": "Standard C",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "de-DE",
+        "provider": "google"
+      },
+      {
+        "voice_id": "de-DE-Standard-F",
+        "name": "Standard F",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "de-DE",
+        "provider": "google"
+      },
+      {
+        "voice_id": "de-DE-Studio-C",
+        "name": "Studio C",
+        "gender": "female",
+        "voice": "studio",
+        "language_code": "de-DE",
+        "provider": "google"
+      },
+      {
+        "voice_id": "de-DE-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "de-DE",
+        "provider": "google"
+      },
+      {
+        "voice_id": "de-DE-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "de-DE",
+        "provider": "google"
+      },
+      {
+        "voice_id": "de-DE-Wavenet-F",
+        "name": "Wavenet F",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "de-DE",
+        "provider": "google"
+      }
+    ]
+  },
+  "el": {
+    "male": [
+      {
+        "voice_id": "el-GR-Chirp3-HD-Achird",
+        "name": "Chirp3 HD Achird",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "el-GR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "el-GR-Chirp3-HD-Algenib",
+        "name": "Chirp3 HD Algenib",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "el-GR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "el-GR-Chirp3-HD-Algieba",
+        "name": "Chirp3 HD Algieba",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "el-GR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "el-GR-Chirp3-HD-Charon",
+        "name": "Chirp3 HD Charon",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "el-GR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "el-GR-Chirp3-HD-Enceladus",
+        "name": "Chirp3 HD Enceladus",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "el-GR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "el-GR-Chirp3-HD-Fenrir",
+        "name": "Chirp3 HD Fenrir",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "el-GR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "el-GR-Chirp3-HD-Iapetus",
+        "name": "Chirp3 HD Iapetus",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "el-GR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "el-GR-Chirp3-HD-Orus",
+        "name": "Chirp3 HD Orus",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "el-GR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "el-GR-Chirp3-HD-Puck",
+        "name": "Chirp3 HD Puck",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "el-GR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "el-GR-Chirp3-HD-Rasalgeth",
+        "name": "Chirp3 HD Rasalgeth",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "el-GR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "el-GR-Chirp3-HD-Sadachbia",
+        "name": "Chirp3 HD Sadachbia",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "el-GR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "el-GR-Chirp3-HD-Sadaltager",
+        "name": "Chirp3 HD Sadaltager",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "el-GR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "el-GR-Chirp3-HD-Schedar",
+        "name": "Chirp3 HD Schedar",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "el-GR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "el-GR-Chirp3-HD-Umbriel",
+        "name": "Chirp3 HD Umbriel",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "el-GR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "el-GR-Chirp3-HD-Zubenelgenubi",
+        "name": "Chirp3 HD Zubenelgenubi",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "el-GR",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "el-GR-Chirp3-HD-Achernar",
+        "name": "Chirp3 HD Achernar",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "el-GR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "el-GR-Chirp3-HD-Aoede",
+        "name": "Chirp3 HD Aoede",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "el-GR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "el-GR-Chirp3-HD-Autonome",
+        "name": "Chirp3 HD Autonome",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "el-GR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "el-GR-Chirp3-HD-Callirhoe",
+        "name": "Chirp3 HD Callirhoe",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "el-GR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "el-GR-Chirp3-HD-Despina",
+        "name": "Chirp3 HD Despina",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "el-GR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "el-GR-Chirp3-HD-Erinome",
+        "name": "Chirp3 HD Erinome",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "el-GR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "el-GR-Chirp3-HD-Gacrux",
+        "name": "Chirp3 HD Gacrux",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "el-GR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "el-GR-Chirp3-HD-Kore",
+        "name": "Chirp3 HD Kore",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "el-GR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "el-GR-Chirp3-HD-Laomedeia",
+        "name": "Chirp3 HD Laomedeia",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "el-GR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "el-GR-Chirp3-HD-Leda",
+        "name": "Chirp3 HD Leda",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "el-GR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "el-GR-Chirp3-HD-Pulcherrima",
+        "name": "Chirp3 HD Pulcherrima",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "el-GR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "el-GR-Chirp3-HD-Sulafat",
+        "name": "Chirp3 HD Sulafat",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "el-GR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "el-GR-Chirp3-HD-Vindemiatrix",
+        "name": "Chirp3 HD Vindemiatrix",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "el-GR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "el-GR-Chirp3-HD-Zephyr",
+        "name": "Chirp3 HD Zephyr",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "el-GR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "el-GR-Standard-B",
+        "name": "Standard B",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "el-GR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "el-GR-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "el-GR",
+        "provider": "google"
+      }
+    ]
+  },
+  "gu": {
+    "male": [
+      {
+        "voice_id": "gu-IN-Standard-B",
+        "name": "Standard B",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "gu-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "gu-IN-Standard-D",
+        "name": "Standard D",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "gu-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "gu-IN-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "gu-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "gu-IN-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "gu-IN",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "gu-IN-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "gu-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "gu-IN-Standard-C",
+        "name": "Standard C",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "gu-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "gu-IN-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "gu-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "gu-IN-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "gu-IN",
+        "provider": "google"
+      }
+    ]
+  },
+  "he": {
+    "male": [
+      {
+        "voice_id": "he-IL-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "he-IL",
+        "provider": "google"
+      },
+      {
+        "voice_id": "he-IL-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "he-IL",
+        "provider": "google"
+      },
+      {
+        "voice_id": "he-IL-Chirp3-HD-Charon",
+        "name": "Chirp3 HD Charon",
+        "gender": "male",
+        "voice": "generative",
+        "language_code": "he-IL",
+        "provider": "google"
+      },
+      {
+        "voice_id": "he-IL-Chirp3-HD-Fenrir",
+        "name": "Chirp3 HD Fenrir",
+        "gender": "male",
+        "voice": "generative",
+        "language_code": "he-IL",
+        "provider": "google"
+      },
+      {
+        "voice_id": "he-IL-Chirp3-HD-Orus",
+        "name": "Chirp3 HD Orus",
+        "gender": "male",
+        "voice": "generative",
+        "language_code": "he-IL",
+        "provider": "google"
+      },
+      {
+        "voice_id": "he-IL-Chirp3-HD-Puck",
+        "name": "Chirp3 HD Puck",
+        "gender": "male",
+        "voice": "generative",
+        "language_code": "he-IL",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "he-IL-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "he-IL",
+        "provider": "google"
+      },
+      {
+        "voice_id": "he-IL-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "he-IL",
+        "provider": "google"
+      },
+      {
+        "voice_id": "he-IL-Chirp3-HD-Aoede",
+        "name": "Chirp3 HD Aoede",
+        "gender": "female",
+        "voice": "generative",
+        "language_code": "he-IL",
+        "provider": "google"
+      },
+      {
+        "voice_id": "he-IL-Chirp3-HD-Kore",
+        "name": "Chirp3 HD Kore",
+        "gender": "female",
+        "voice": "generative",
+        "language_code": "he-IL",
+        "provider": "google"
+      },
+      {
+        "voice_id": "he-IL-Chirp3-HD-Leda",
+        "name": "Chirp3 HD Leda",
+        "gender": "female",
+        "voice": "generative",
+        "language_code": "he-IL",
+        "provider": "google"
+      },
+      {
+        "voice_id": "he-IL-Chirp3-HD-Zephyr",
+        "name": "Chirp3 HD Zephyr",
+        "gender": "female",
+        "voice": "generative",
+        "language_code": "he-IL",
+        "provider": "google"
+      }
+    ]
+  },
+  "he-ancient": {
+    "male": [
+      {
+        "voice_id": "he-IL-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "he-IL",
+        "provider": "google"
+      },
+      {
+        "voice_id": "he-IL-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "he-IL",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "he-IL-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "he-IL",
+        "provider": "google"
+      },
+      {
+        "voice_id": "he-IL-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "he-IL",
+        "provider": "google"
+      }
+    ]
+  },
+  "hi": {
+    "male": [
+      {
+        "voice_id": "hi-IN-Neural2-B",
+        "name": "Neural2 B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "hi-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "hi-IN-Neural2-C",
+        "name": "Neural2 C",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "hi-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "hi-IN-Standard-B",
+        "name": "Standard B",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "hi-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "hi-IN-Standard-C",
+        "name": "Standard C",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "hi-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "hi-IN-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "hi-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "hi-IN-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "hi-IN",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "hi-IN-Neural2-A",
+        "name": "Neural2 A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "hi-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "hi-IN-Neural2-D",
+        "name": "Neural2 D",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "hi-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "hi-IN-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "hi-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "hi-IN-Standard-D",
+        "name": "Standard D",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "hi-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "hi-IN-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "hi-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "hi-IN-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "hi-IN",
+        "provider": "google"
+      }
+    ]
+  },
+  "hu": {
+    "male": [],
+    "female": [
+      {
+        "voice_id": "hu-HU-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "hu-HU",
+        "provider": "google"
+      },
+      {
+        "voice_id": "hu-HU-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "hu-HU",
+        "provider": "google"
+      }
+    ]
+  },
+  "is": {
+    "male": [],
+    "female": [
+      {
+        "voice_id": "is-IS-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "is-IS",
+        "provider": "google"
+      }
+    ]
+  },
+  "id": {
+    "male": [
+      {
+        "voice_id": "id-ID-Standard-B",
+        "name": "Standard B",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "id-ID",
+        "provider": "google"
+      },
+      {
+        "voice_id": "id-ID-Standard-C",
+        "name": "Standard C",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "id-ID",
+        "provider": "google"
+      },
+      {
+        "voice_id": "id-ID-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "id-ID",
+        "provider": "google"
+      },
+      {
+        "voice_id": "id-ID-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "id-ID",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "id-ID-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "id-ID",
+        "provider": "google"
+      },
+      {
+        "voice_id": "id-ID-Standard-D",
+        "name": "Standard D",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "id-ID",
+        "provider": "google"
+      },
+      {
+        "voice_id": "id-ID-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "id-ID",
+        "provider": "google"
+      },
+      {
+        "voice_id": "id-ID-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "id-ID",
+        "provider": "google"
+      }
+    ]
+  },
+  "it": {
+    "male": [
+      {
+        "voice_id": "it-IT-Neural2-C",
+        "name": "Neural2 C",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "it-IT",
+        "provider": "google"
+      },
+      {
+        "voice_id": "it-IT-Standard-C",
+        "name": "Standard C",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "it-IT",
+        "provider": "google"
+      },
+      {
+        "voice_id": "it-IT-Standard-D",
+        "name": "Standard D",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "it-IT",
+        "provider": "google"
+      },
+      {
+        "voice_id": "it-IT-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "it-IT",
+        "provider": "google"
+      },
+      {
+        "voice_id": "it-IT-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "it-IT",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "it-IT-Neural2-A",
+        "name": "Neural2 A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "it-IT",
+        "provider": "google"
+      },
+      {
+        "voice_id": "it-IT-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "it-IT",
+        "provider": "google"
+      },
+      {
+        "voice_id": "it-IT-Standard-B",
+        "name": "Standard B",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "it-IT",
+        "provider": "google"
+      },
+      {
+        "voice_id": "it-IT-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "it-IT",
+        "provider": "google"
+      },
+      {
+        "voice_id": "it-IT-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "it-IT",
+        "provider": "google"
+      }
+    ]
+  },
+  "la": {
+    "male": [
+      {
+        "voice_id": "it-IT-Neural2-C",
+        "name": "Neural2 C",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "it-IT",
+        "provider": "google"
+      },
+      {
+        "voice_id": "it-IT-Standard-C",
+        "name": "Standard C",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "it-IT",
+        "provider": "google"
+      },
+      {
+        "voice_id": "it-IT-Standard-D",
+        "name": "Standard D",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "it-IT",
+        "provider": "google"
+      },
+      {
+        "voice_id": "it-IT-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "it-IT",
+        "provider": "google"
+      },
+      {
+        "voice_id": "it-IT-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "it-IT",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "it-IT-Neural2-A",
+        "name": "Neural2 A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "it-IT",
+        "provider": "google"
+      },
+      {
+        "voice_id": "it-IT-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "it-IT",
+        "provider": "google"
+      },
+      {
+        "voice_id": "it-IT-Standard-B",
+        "name": "Standard B",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "it-IT",
+        "provider": "google"
+      },
+      {
+        "voice_id": "it-IT-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "it-IT",
+        "provider": "google"
+      },
+      {
+        "voice_id": "it-IT-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "it-IT",
+        "provider": "google"
+      }
+    ]
+  },
+  "ja": {
+    "male": [
+      {
+        "voice_id": "ja-JP-Neural2-C",
+        "name": "Neural2 C",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "ja-JP",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ja-JP-Neural2-D",
+        "name": "Neural2 D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "ja-JP",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ja-JP-Standard-D",
+        "name": "Standard D",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "ja-JP",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ja-JP-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "ja-JP",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ja-JP-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "ja-JP",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ja-JP-Chirp3-HD-Charon",
+        "name": "Chirp3 HD Charon",
+        "gender": "male",
+        "voice": "generative",
+        "language_code": "ja-JP",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ja-JP-Chirp3-HD-Fenrir",
+        "name": "Chirp3 HD Fenrir",
+        "gender": "male",
+        "voice": "generative",
+        "language_code": "ja-JP",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ja-JP-Chirp3-HD-Orus",
+        "name": "Chirp3 HD Orus",
+        "gender": "male",
+        "voice": "generative",
+        "language_code": "ja-JP",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ja-JP-Chirp3-HD-Puck",
+        "name": "Chirp3 HD Puck",
+        "gender": "male",
+        "voice": "generative",
+        "language_code": "ja-JP",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "ja-JP-Neural2-B",
+        "name": "Neural2 B",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "ja-JP",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ja-JP-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "ja-JP",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ja-JP-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "ja-JP",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ja-JP-Studio-Deep-A",
+        "name": "Studio Deep A",
+        "gender": "female",
+        "voice": "studio",
+        "language_code": "ja-JP",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ja-JP-Chirp3-HD-Aoede",
+        "name": "Chirp3 HD Aoede",
+        "gender": "female",
+        "voice": "generative",
+        "language_code": "ja-JP",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ja-JP-Chirp3-HD-Kore",
+        "name": "Chirp3 HD Kore",
+        "gender": "female",
+        "voice": "generative",
+        "language_code": "ja-JP",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ja-JP-Chirp3-HD-Leda",
+        "name": "Chirp3 HD Leda",
+        "gender": "female",
+        "voice": "generative",
+        "language_code": "ja-JP",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ja-JP-Chirp3-HD-Zephyr",
+        "name": "Chirp3 HD Zephyr",
+        "gender": "female",
+        "voice": "generative",
+        "language_code": "ja-JP",
+        "provider": "google"
+      }
+    ]
+  },
+  "kn": {
+    "male": [
+      {
+        "voice_id": "kn-IN-Standard-B",
+        "name": "Standard B",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "kn-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "kn-IN-Standard-D",
+        "name": "Standard D",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "kn-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "kn-IN-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "kn-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "kn-IN-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "kn-IN",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "kn-IN-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "kn-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "kn-IN-Standard-C",
+        "name": "Standard C",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "kn-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "kn-IN-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "kn-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "kn-IN-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "kn-IN",
+        "provider": "google"
+      }
+    ]
+  },
+  "ko": {
+    "male": [
+      {
+        "voice_id": "ko-KR-Neural2-C",
+        "name": "Neural2 C",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "ko-KR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ko-KR-Standard-C",
+        "name": "Standard C",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "ko-KR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ko-KR-Standard-D",
+        "name": "Standard D",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "ko-KR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ko-KR-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "ko-KR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ko-KR-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "ko-KR",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "ko-KR-Neural2-A",
+        "name": "Neural2 A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "ko-KR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ko-KR-Neural2-B",
+        "name": "Neural2 B",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "ko-KR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ko-KR-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "ko-KR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ko-KR-Standard-B",
+        "name": "Standard B",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "ko-KR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ko-KR-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "ko-KR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ko-KR-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "ko-KR",
+        "provider": "google"
+      }
+    ]
+  },
+  "lv": {
+    "male": [
+      {
+        "voice_id": "lv-LV-Standard-A",
+        "name": "Standard A",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "lv-LV",
+        "provider": "google"
+      }
+    ],
+    "female": []
+  },
+  "lt": {
+    "male": [
+      {
+        "voice_id": "lt-LT-Standard-A",
+        "name": "Standard A",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "lt-LT",
+        "provider": "google"
+      }
+    ],
+    "female": []
+  },
+  "ms": {
+    "male": [
+      {
+        "voice_id": "ms-MY-Standard-B",
+        "name": "Standard B",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "ms-MY",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ms-MY-Standard-D",
+        "name": "Standard D",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "ms-MY",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ms-MY-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "ms-MY",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ms-MY-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "ms-MY",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "ms-MY-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "ms-MY",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ms-MY-Standard-C",
+        "name": "Standard C",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "ms-MY",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ms-MY-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "ms-MY",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ms-MY-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "ms-MY",
+        "provider": "google"
+      }
+    ]
+  },
+  "ml": {
+    "male": [
+      {
+        "voice_id": "ml-IN-Standard-B",
+        "name": "Standard B",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "ml-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ml-IN-Standard-D",
+        "name": "Standard D",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "ml-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ml-IN-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "ml-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ml-IN-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "ml-IN",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "ml-IN-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "ml-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ml-IN-Standard-C",
+        "name": "Standard C",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "ml-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ml-IN-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "ml-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ml-IN-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "ml-IN",
+        "provider": "google"
+      }
+    ]
+  },
+  "zh": {
+    "male": [
+      {
+        "voice_id": "cmn-TW-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "cmn-TW",
+        "provider": "google"
+      },
+      {
+        "voice_id": "cmn-TW-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "cmn-TW",
+        "provider": "google"
+      },
+      {
+        "voice_id": "cmn-CN-Standard-B",
+        "name": "Standard B",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "cmn-CN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "cmn-CN-Standard-C",
+        "name": "Standard C",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "cmn-CN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "cmn-CN-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "cmn-CN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "cmn-CN-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "cmn-CN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "cmn-TW-Standard-B",
+        "name": "Standard B",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "cmn-TW",
+        "provider": "google"
+      },
+      {
+        "voice_id": "cmn-TW-Standard-C",
+        "name": "Standard C",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "cmn-TW",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "cmn-TW-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "cmn-TW",
+        "provider": "google"
+      },
+      {
+        "voice_id": "cmn-CN-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "cmn-CN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "cmn-CN-Standard-D",
+        "name": "Standard D",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "cmn-CN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "cmn-CN-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "cmn-CN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "cmn-CN-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "cmn-CN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "cmn-TW-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "cmn-TW",
+        "provider": "google"
+      }
+    ]
+  },
+  "zh-TW": {
+    "male": [
+      {
+        "voice_id": "cmn-CN-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "cmn-CN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "cmn-TW-Standard-B",
+        "name": "Standard B",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "cmn-TW",
+        "provider": "google"
+      },
+      {
+        "voice_id": "cmn-TW-Standard-C",
+        "name": "Standard C",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "cmn-TW",
+        "provider": "google"
+      },
+      {
+        "voice_id": "cmn-TW-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "cmn-TW",
+        "provider": "google"
+      },
+      {
+        "voice_id": "cmn-TW-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "cmn-TW",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "cmn-CN-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "cmn-CN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "cmn-TW-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "cmn-TW",
+        "provider": "google"
+      },
+      {
+        "voice_id": "cmn-TW-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "cmn-TW",
+        "provider": "google"
+      }
+    ]
+  },
+  "mr": {
+    "male": [
+      {
+        "voice_id": "mr-IN-Standard-B",
+        "name": "Standard B",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "mr-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "mr-IN-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "mr-IN",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "mr-IN-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "mr-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "mr-IN-Standard-C",
+        "name": "Standard C",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "mr-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "mr-IN-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "mr-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "mr-IN-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "mr-IN",
+        "provider": "google"
+      }
+    ]
+  },
+  "nb": {
+    "male": [
+      {
+        "voice_id": "nb-NO-Standard-B",
+        "name": "Standard B",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "nb-NO",
+        "provider": "google"
+      },
+      {
+        "voice_id": "nb-NO-Standard-D",
+        "name": "Standard D",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "nb-NO",
+        "provider": "google"
+      },
+      {
+        "voice_id": "nb-NO-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "nb-NO",
+        "provider": "google"
+      },
+      {
+        "voice_id": "nb-NO-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "nb-NO",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "nb-NO-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "nb-NO",
+        "provider": "google"
+      },
+      {
+        "voice_id": "nb-NO-Standard-C",
+        "name": "Standard C",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "nb-NO",
+        "provider": "google"
+      },
+      {
+        "voice_id": "nb-NO-Standard-E",
+        "name": "Standard E",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "nb-NO",
+        "provider": "google"
+      },
+      {
+        "voice_id": "nb-NO-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "nb-NO",
+        "provider": "google"
+      },
+      {
+        "voice_id": "nb-NO-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "nb-NO",
+        "provider": "google"
+      },
+      {
+        "voice_id": "nb-NO-Wavenet-E",
+        "name": "Wavenet E",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "nb-NO",
+        "provider": "google"
+      }
+    ]
+  },
+  "pl": {
+    "male": [
+      {
+        "voice_id": "pl-PL-Standard-B",
+        "name": "Standard B",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "pl-PL",
+        "provider": "google"
+      },
+      {
+        "voice_id": "pl-PL-Standard-C",
+        "name": "Standard C",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "pl-PL",
+        "provider": "google"
+      },
+      {
+        "voice_id": "pl-PL-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "pl-PL",
+        "provider": "google"
+      },
+      {
+        "voice_id": "pl-PL-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "pl-PL",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "pl-PL-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "pl-PL",
+        "provider": "google"
+      },
+      {
+        "voice_id": "pl-PL-Standard-D",
+        "name": "Standard D",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "pl-PL",
+        "provider": "google"
+      },
+      {
+        "voice_id": "pl-PL-Standard-E",
+        "name": "Standard E",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "pl-PL",
+        "provider": "google"
+      },
+      {
+        "voice_id": "pl-PL-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "pl-PL",
+        "provider": "google"
+      },
+      {
+        "voice_id": "pl-PL-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "pl-PL",
+        "provider": "google"
+      },
+      {
+        "voice_id": "pl-PL-Wavenet-E",
+        "name": "Wavenet E",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "pl-PL",
+        "provider": "google"
+      }
+    ]
+  },
+  "pt": {
+    "male": [
+      {
+        "voice_id": "pt-BR-Neural2-B",
+        "name": "Neural2 B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "pt-BR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "pt-BR-Standard-B",
+        "name": "Standard B",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "pt-BR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "pt-BR-Studio-B",
+        "name": "Studio B",
+        "gender": "male",
+        "voice": "studio",
+        "language_code": "pt-BR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "pt-BR-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "pt-BR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "pt-PT-Standard-B",
+        "name": "Standard B",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "pt-PT",
+        "provider": "google"
+      },
+      {
+        "voice_id": "pt-PT-Standard-C",
+        "name": "Standard C",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "pt-PT",
+        "provider": "google"
+      },
+      {
+        "voice_id": "pt-PT-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "pt-PT",
+        "provider": "google"
+      },
+      {
+        "voice_id": "pt-PT-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "pt-PT",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "pt-BR-Neural2-A",
+        "name": "Neural2 A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "pt-BR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "pt-BR-Neural2-C",
+        "name": "Neural2 C",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "pt-BR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "pt-BR-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "pt-BR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "pt-BR-Standard-C",
+        "name": "Standard C",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "pt-BR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "pt-BR-Studio-C",
+        "name": "Studio C",
+        "gender": "female",
+        "voice": "studio",
+        "language_code": "pt-BR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "pt-BR-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "pt-BR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "pt-BR-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "pt-BR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "pt-PT-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "pt-PT",
+        "provider": "google"
+      },
+      {
+        "voice_id": "pt-PT-Standard-D",
+        "name": "Standard D",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "pt-PT",
+        "provider": "google"
+      },
+      {
+        "voice_id": "pt-PT-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "pt-PT",
+        "provider": "google"
+      },
+      {
+        "voice_id": "pt-PT-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "pt-PT",
+        "provider": "google"
+      }
+    ]
+  },
+  "pa": {
+    "male": [
+      {
+        "voice_id": "pa-IN-Standard-B",
+        "name": "Standard B",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "pa-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "pa-IN-Standard-D",
+        "name": "Standard D",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "pa-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "pa-IN-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "pa-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "pa-IN-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "pa-IN",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "pa-IN-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "pa-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "pa-IN-Standard-C",
+        "name": "Standard C",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "pa-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "pa-IN-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "pa-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "pa-IN-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "pa-IN",
+        "provider": "google"
+      }
+    ]
+  },
+  "ro": {
+    "male": [],
+    "female": [
+      {
+        "voice_id": "ro-RO-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "ro-RO",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ro-RO-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "ro-RO",
+        "provider": "google"
+      }
+    ]
+  },
+  "ru": {
+    "male": [
+      {
+        "voice_id": "ru-RU-Standard-B",
+        "name": "Standard B",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "ru-RU",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ru-RU-Standard-D",
+        "name": "Standard D",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "ru-RU",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ru-RU-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "ru-RU",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ru-RU-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "ru-RU",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "ru-RU-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "ru-RU",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ru-RU-Standard-C",
+        "name": "Standard C",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "ru-RU",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ru-RU-Standard-E",
+        "name": "Standard E",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "ru-RU",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ru-RU-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "ru-RU",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ru-RU-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "ru-RU",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ru-RU-Wavenet-E",
+        "name": "Wavenet E",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "ru-RU",
+        "provider": "google"
+      }
+    ]
+  },
+  "sr": {
+    "male": [],
+    "female": [
+      {
+        "voice_id": "sr-RS-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "sr-RS",
+        "provider": "google"
+      }
+    ]
+  },
+  "sk": {
+    "male": [],
+    "female": [
+      {
+        "voice_id": "sk-SK-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "sk-SK",
+        "provider": "google"
+      },
+      {
+        "voice_id": "sk-SK-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "sk-SK",
+        "provider": "google"
+      }
+    ]
+  },
+  "es": {
+    "male": [
+      {
+        "voice_id": "es-ES-Neural2-B",
+        "name": "Neural2 B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "es-ES",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-ES-Neural2-F",
+        "name": "Neural2 F",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "es-ES",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-ES-Polyglot-1",
+        "name": "Polyglot 1",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "es-ES",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-ES-Standard-B",
+        "name": "Standard B",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "es-ES",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-ES-Studio-F",
+        "name": "Studio F",
+        "gender": "male",
+        "voice": "studio",
+        "language_code": "es-ES",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-ES-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "es-ES",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-US-Neural2-B",
+        "name": "Neural2 B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "es-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-US-Neural2-C",
+        "name": "Neural2 C",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "es-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-US-News-D",
+        "name": "News D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "es-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-US-News-E",
+        "name": "News E",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "es-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-US-Polyglot-1",
+        "name": "Polyglot 1",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "es-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-US-Standard-B",
+        "name": "Standard B",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "es-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-US-Standard-C",
+        "name": "Standard C",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "es-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-US-Studio-B",
+        "name": "Studio B",
+        "gender": "male",
+        "voice": "studio",
+        "language_code": "es-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-US-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "es-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-US-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "es-US",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "es-ES-Neural2-A",
+        "name": "Neural2 A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "es-ES",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-ES-Neural2-C",
+        "name": "Neural2 C",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "es-ES",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-ES-Neural2-D",
+        "name": "Neural2 D",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "es-ES",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-ES-Neural2-E",
+        "name": "Neural2 E",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "es-ES",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-ES-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "es-ES",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-ES-Standard-C",
+        "name": "Standard C",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "es-ES",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-ES-Standard-D",
+        "name": "Standard D",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "es-ES",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-ES-Studio-C",
+        "name": "Studio C",
+        "gender": "female",
+        "voice": "studio",
+        "language_code": "es-ES",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-ES-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "es-ES",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-ES-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "es-ES",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-US-Neural2-A",
+        "name": "Neural2 A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "es-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-US-News-F",
+        "name": "News F",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "es-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-US-News-G",
+        "name": "News G",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "es-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-US-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "es-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-US-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "es-US",
+        "provider": "google"
+      }
+    ]
+  },
+  "es-ES": {
+    "male": [
+      {
+        "voice_id": "es-ES-Neural2-B",
+        "name": "Neural2 B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "es-ES",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-ES-Neural2-F",
+        "name": "Neural2 F",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "es-ES",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-ES-Polyglot-1",
+        "name": "Polyglot 1",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "es-ES",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-ES-Standard-B",
+        "name": "Standard B",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "es-ES",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-ES-Studio-F",
+        "name": "Studio F",
+        "gender": "male",
+        "voice": "studio",
+        "language_code": "es-ES",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-ES-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "es-ES",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "es-ES-Neural2-A",
+        "name": "Neural2 A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "es-ES",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-ES-Neural2-C",
+        "name": "Neural2 C",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "es-ES",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-ES-Neural2-D",
+        "name": "Neural2 D",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "es-ES",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-ES-Neural2-E",
+        "name": "Neural2 E",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "es-ES",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-ES-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "es-ES",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-ES-Standard-C",
+        "name": "Standard C",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "es-ES",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-ES-Standard-D",
+        "name": "Standard D",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "es-ES",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-ES-Studio-C",
+        "name": "Studio C",
+        "gender": "female",
+        "voice": "studio",
+        "language_code": "es-ES",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-ES-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "es-ES",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-ES-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "es-ES",
+        "provider": "google"
+      }
+    ]
+  },
+  "es-US": {
+    "male": [
+      {
+        "voice_id": "es-US-Neural2-B",
+        "name": "Neural2 B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "es-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-US-Neural2-C",
+        "name": "Neural2 C",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "es-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-US-News-D",
+        "name": "News D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "es-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-US-News-E",
+        "name": "News E",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "es-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-US-Polyglot-1",
+        "name": "Polyglot 1",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "es-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-US-Standard-B",
+        "name": "Standard B",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "es-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-US-Standard-C",
+        "name": "Standard C",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "es-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-US-Studio-B",
+        "name": "Studio B",
+        "gender": "male",
+        "voice": "studio",
+        "language_code": "es-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-US-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "es-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-US-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "es-US",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "es-US-Neural2-A",
+        "name": "Neural2 A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "es-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-US-News-F",
+        "name": "News F",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "es-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-US-News-G",
+        "name": "News G",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "es-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-US-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "es-US",
+        "provider": "google"
+      },
+      {
+        "voice_id": "es-US-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "es-US",
+        "provider": "google"
+      }
+    ]
+  },
+  "sv": {
+    "male": [
+      {
+        "voice_id": "sv-SE-Standard-D",
+        "name": "Standard D",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "sv-SE",
+        "provider": "google"
+      },
+      {
+        "voice_id": "sv-SE-Standard-E",
+        "name": "Standard E",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "sv-SE",
+        "provider": "google"
+      },
+      {
+        "voice_id": "sv-SE-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "sv-SE",
+        "provider": "google"
+      },
+      {
+        "voice_id": "sv-SE-Wavenet-E",
+        "name": "Wavenet E",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "sv-SE",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "sv-SE-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "sv-SE",
+        "provider": "google"
+      },
+      {
+        "voice_id": "sv-SE-Standard-B",
+        "name": "Standard B",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "sv-SE",
+        "provider": "google"
+      },
+      {
+        "voice_id": "sv-SE-Standard-C",
+        "name": "Standard C",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "sv-SE",
+        "provider": "google"
+      },
+      {
+        "voice_id": "sv-SE-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "sv-SE",
+        "provider": "google"
+      },
+      {
+        "voice_id": "sv-SE-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "sv-SE",
+        "provider": "google"
+      },
+      {
+        "voice_id": "sv-SE-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "sv-SE",
+        "provider": "google"
+      }
+    ]
+  },
+  "ta": {
+    "male": [
+      {
+        "voice_id": "ta-IN-Standard-B",
+        "name": "Standard B",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "ta-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ta-IN-Standard-D",
+        "name": "Standard D",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "ta-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ta-IN-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "ta-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ta-IN-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "ta-IN",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "ta-IN-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "ta-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ta-IN-Standard-C",
+        "name": "Standard C",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "ta-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ta-IN-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "ta-IN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "ta-IN-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "ta-IN",
+        "provider": "google"
+      }
+    ]
+  },
+  "te": {
+    "male": [
+      {
+        "voice_id": "te-IN-Standard-B",
+        "name": "Standard B",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "te-IN",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "te-IN-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "te-IN",
+        "provider": "google"
+      }
+    ]
+  },
+  "th": {
+    "male": [
+      {
+        "voice_id": "th-TH-Chirp3-HD-Algenib",
+        "name": "Chirp3 HD Algenib",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "th-TH",
+        "provider": "google"
+      },
+      {
+        "voice_id": "th-TH-Chirp3-HD-Alnilam",
+        "name": "Chirp3 HD Alnilam",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "th-TH",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "th-TH-Neural2-C",
+        "name": "Neural2 C",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "th-TH",
+        "provider": "google"
+      },
+      {
+        "voice_id": "th-TH-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "th-TH",
+        "provider": "google"
+      }
+    ]
+  },
+  "tr": {
+    "male": [
+      {
+        "voice_id": "tr-TR-Standard-B",
+        "name": "Standard B",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "tr-TR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "tr-TR-Standard-E",
+        "name": "Standard E",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "tr-TR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "tr-TR-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "tr-TR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "tr-TR-Wavenet-E",
+        "name": "Wavenet E",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "tr-TR",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "tr-TR-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "tr-TR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "tr-TR-Standard-C",
+        "name": "Standard C",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "tr-TR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "tr-TR-Standard-D",
+        "name": "Standard D",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "tr-TR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "tr-TR-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "tr-TR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "tr-TR-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "tr-TR",
+        "provider": "google"
+      },
+      {
+        "voice_id": "tr-TR-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "tr-TR",
+        "provider": "google"
+      }
+    ]
+  },
+  "uk": {
+    "male": [],
+    "female": [
+      {
+        "voice_id": "uk-UA-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "uk-UA",
+        "provider": "google"
+      },
+      {
+        "voice_id": "uk-UA-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "uk-UA",
+        "provider": "google"
+      }
+    ]
+  },
+  "vi": {
+    "male": [
+      {
+        "voice_id": "vi-VN-Neural2-D",
+        "name": "Neural2 D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "vi-VN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "vi-VN-Standard-B",
+        "name": "Standard B",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "vi-VN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "vi-VN-Standard-D",
+        "name": "Standard D",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "vi-VN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "vi-VN-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "vi-VN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "vi-VN-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "vi-VN",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "vi-VN-Neural2-A",
+        "name": "Neural2 A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "vi-VN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "vi-VN-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "vi-VN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "vi-VN-Standard-C",
+        "name": "Standard C",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "vi-VN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "vi-VN-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "vi-VN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "vi-VN-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "vi-VN",
+        "provider": "google"
+      }
+    ]
+  },
+  "vi-VN-north": {
+    "male": [
+      {
+        "voice_id": "vi-VN-Neural2-D",
+        "name": "Neural2 D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "vi-VN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "vi-VN-Standard-B",
+        "name": "Standard B",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "vi-VN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "vi-VN-Standard-D",
+        "name": "Standard D",
+        "gender": "male",
+        "voice": "standard",
+        "language_code": "vi-VN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "vi-VN-Wavenet-B",
+        "name": "Wavenet B",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "vi-VN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "vi-VN-Wavenet-D",
+        "name": "Wavenet D",
+        "gender": "male",
+        "voice": "premium",
+        "language_code": "vi-VN",
+        "provider": "google"
+      }
+    ],
+    "female": [
+      {
+        "voice_id": "vi-VN-Neural2-A",
+        "name": "Neural2 A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "vi-VN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "vi-VN-Standard-A",
+        "name": "Standard A",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "vi-VN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "vi-VN-Standard-C",
+        "name": "Standard C",
+        "gender": "female",
+        "voice": "standard",
+        "language_code": "vi-VN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "vi-VN-Wavenet-A",
+        "name": "Wavenet A",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "vi-VN",
+        "provider": "google"
+      },
+      {
+        "voice_id": "vi-VN-Wavenet-C",
+        "name": "Wavenet C",
+        "gender": "female",
+        "voice": "premium",
+        "language_code": "vi-VN",
+        "provider": "google"
+      }
+    ]
+  }
+}

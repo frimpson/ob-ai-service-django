@@ -1,0 +1,521 @@
+{
+    "en-US": {
+      "male": [
+        {
+          "elevenlabs_voice_id": "ashjVK50jp28G73AUTnb",
+          "name": "Michael",
+          "gender": "male",
+          "voice": "neural",
+          "language_code": "en-US",
+          "provider": "elevenlabs",
+          "accent": "standard",
+          "user_count": 611142,
+          "voice_id": "Michael"
+        }
+      ],
+      "female": [
+        {
+          "elevenlabs_voice_id": "yj30vwTGJxSHezdAGsv9",
+          "name": "Jessa",
+          "gender": "female",
+          "voice": "neural",
+          "language_code": "en-US",
+          "provider": "elevenlabs",
+          "accent": "standard",
+          "user_count": 322849,
+          "voice_id": "Jessa"
+        }
+      ]
+    },
+    "en-GB": {
+      "male": [
+        {
+          "elevenlabs_voice_id": "Fahco4VZzobUeiPqni1S",
+          "name": "Archer",
+          "gender": "male",
+          "voice": "neural",
+          "language_code": "en-GB",
+          "provider": "elevenlabs",
+          "accent": "british",
+          "usage_character_count_1y": 3157848368,
+          "voice_id": "Archer"
+        }
+      ],
+      "female": [
+        {
+          "elevenlabs_voice_id": "Dnn0czBjAzqgVwuO4wXV",
+          "name": "Aiva",
+          "gender": "female",
+          "voice": "neural",
+          "language_code": "en-GB",
+          "provider": "elevenlabs",
+          "accent": "british",
+          "usage_character_count_1y": 6137400512,
+          "voice_id": "Aiva"
+        }
+      ]
+    },
+    "en-AU": {
+      "male": [
+        {
+          "elevenlabs_voice_id": "YCxeyFA0G7yTk6Wuv2oq",
+          "name": "Matt",
+          "gender": "male",
+          "voice": "neural",
+          "language_code": "en-AU",
+          "provider": "elevenlabs",
+          "accent": "australian",
+          "usage_character_count_1y": 619643955,
+          "voice_id": "Matt"
+        }
+      ],
+      "female": [
+        {
+          "elevenlabs_voice_id": "NihRgaLj2HWAjvZ5XNxl",
+          "name": "Matilda",
+          "gender": "female",
+          "voice": "neural",
+          "language_code": "en-AU",
+          "provider": "elevenlabs",
+          "accent": "australian",
+          "usage_character_count_1y": 633873027,
+          "voice_id": "Matilda"
+        }
+      ]
+    },
+    "en": {
+      "male": [
+        {
+          "elevenlabs_voice_id": "ashjVK50jp28G73AUTnb",
+          "name": "Michael US",
+          "gender": "male",
+          "voice": "neural",
+          "language_code": "en-US",
+          "provider": "elevenlabs",
+          "accent": "standard",
+          "user_count": 611142,
+          "voice_id": "Michael"
+        },
+        {
+          "elevenlabs_voice_id": "UxeNKVidAPGOtgg3CLBB",
+          "name": "Anurag Indian",
+          "gender": "male",
+          "voice": "neural",
+          "language_code": "en-In",
+          "provider": "elevenlabs",
+          "accent": "standard",
+          "user_count": 611142,
+          "voice_id": "Anurag Indian"
+        },
+        {
+          "elevenlabs_voice_id": "Fahco4VZzobUeiPqni1S",
+          "name": "Archer GB",
+          "gender": "male",
+          "voice": "neural",
+          "language_code": "en-GB",
+          "provider": "elevenlabs",
+          "accent": "british",
+          "usage_character_count_1y": 3157848368,
+          "voice_id": "Archer"
+        },
+        {
+          "elevenlabs_voice_id": "YCxeyFA0G7yTk6Wuv2oq",
+          "name": "Matt AU",
+          "gender": "male",
+          "voice": "neural",
+          "language_code": "en-AU",
+          "provider": "elevenlabs",
+          "accent": "australian",
+          "usage_character_count_1y": 619643955,
+          "voice_id": "Matt"
+        },
+        {
+          "elevenlabs_voice_id": "8SNzJpKT62Cqqqe8Injx",
+          "name": "Michael Irish",
+          "gender": "male",
+          "voice": "neural",
+          "language_code": "en-IR",
+          "provider": "elevenlabs",
+          "accent": "irish",
+          "usage_character_count_1y": 619643955,
+          "voice_id": "Michael Irish"
+        },
+        {
+            "elevenlabs_voice_id": "OjkyUe8dIihIFvOisuvM",
+            "name": "Martin Li Chinese",
+            "gender": "male",
+            "voice": "neural",
+            "language_code": "zh-CN",
+            "provider": "elevenlabs",
+            "accent": "mandarin",
+            "user_count": 11992,
+            "voice_id": "Martin Li Chinese"
+          },
+          {
+              "elevenlabs_voice_id": "mbL34QDB5FptPamlgvX5",
+              "name": "Jay Singapore",
+              "gender": "male",
+              "voice": "neural",
+              "language_code": "en-SG",
+              "provider": "elevenlabs",
+              "accent": "mandarin",
+              "user_count": 11992,
+              "voice_id": "Jay Singapore"
+            }
+      ],
+      "female": [
+        {
+          "elevenlabs_voice_id": "yj30vwTGJxSHezdAGsv9",
+          "name": "Jessa",
+          "gender": "female",
+          "voice": "neural",
+          "language_code": "en-US",
+          "provider": "elevenlabs",
+          "accent": "standard",
+          "user_count": 322849,
+          "voice_id": "Jessa"
+        },
+        {
+          "elevenlabs_voice_id": "Dnn0czBjAzqgVwuO4wXV",
+          "name": "Aiva",
+          "gender": "female",
+          "voice": "neural",
+          "language_code": "en-GB",
+          "provider": "elevenlabs",
+          "accent": "british",
+          "usage_character_count_1y": 6137400512,
+          "voice_id": "Aiva"
+        },
+        {
+          "elevenlabs_voice_id": "NihRgaLj2HWAjvZ5XNxl",
+          "name": "Matilda",
+          "gender": "female",
+          "voice": "neural",
+          "language_code": "en-AU",
+          "provider": "elevenlabs",
+          "accent": "australian",
+          "usage_character_count_1y": 633873027,
+          "voice_id": "Matilda"
+        },
+        {
+            "elevenlabs_voice_id": "7QwDAfHpHjPD14XYTSiq",
+            "name": "Lee Malaysia",
+            "gender": "female",
+            "voice": "neural",
+            "language_code": "en-SG",
+            "provider": "elevenlabs",
+            "accent": "Malay",
+            "usage_character_count_1y": 633873027,
+            "voice_id": "Lee Malaysia"
+          }
+      ]
+    },
+    "zh": {
+      "male": [
+        {
+          "elevenlabs_voice_id": "WuLq5z7nEcrhppO0ZQJw",
+          "name": "Martin Li",
+          "gender": "male",
+          "voice": "neural",
+          "language_code": "zh-CN",
+          "provider": "elevenlabs",
+          "accent": "mandarin",
+          "user_count": 11992,
+          "voice_id": "Martin Li"
+        }
+      ],
+      "female": [
+        {
+          "elevenlabs_voice_id": "hkfHEbBvdQFNX4uWHqRF",
+          "name": "Stacy - Sweet and Cute Chinese",
+          "gender": "female",
+          "voice": "neural",
+          "language_code": "zh-CN",
+          "provider": "elevenlabs",
+          "accent": "mandarin",
+          "user_count": 11013,
+          "voice_id": "Stacy - Sweet and Cute Chinese"
+        }
+      ]
+    },
+    "vi-VN-north": {
+      "male": [
+        {
+          "elevenlabs_voice_id": "ueSxRO0nLF1bj93J2hVt",
+          "name": "Trung Caha",
+          "gender": "male",
+          "voice": "neural",
+          "language_code": "vi-VN",
+          "provider": "elevenlabs",
+          "accent": "north",
+          "user_count": 21376,
+          "voice_id": "Trung Caha"
+        }
+      ],
+      "female": [
+        {
+          "elevenlabs_voice_id": "BlZK9tHPU6XXjwOSIiYA",
+          "name": "HuyenTrang",
+          "gender": "female",
+          "voice": "neural",
+          "language_code": "vi-VN",
+          "provider": "elevenlabs",
+          "accent": "north",
+          "user_count": 11535,
+          "voice_id": "HuyenTrang"
+        }
+      ]
+    },
+    "vi": {
+      "male": [
+        {
+          "elevenlabs_voice_id": "ueSxRO0nLF1bj93J2hVt",
+          "name": "Trung Caha",
+          "gender": "male",
+          "voice": "neural",
+          "language_code": "vi-VN",
+          "provider": "elevenlabs",
+          "accent": "north",
+          "user_count": 21376,
+          "voice_id": "Trung Caha"
+        }
+      ],
+      "female": [
+        {
+          "elevenlabs_voice_id": "BlZK9tHPU6XXjwOSIiYA",
+          "name": "HuyenTrang",
+          "gender": "female",
+          "voice": "neural",
+          "language_code": "vi-VN",
+          "provider": "elevenlabs",
+          "accent": "north",
+          "user_count": 11535,
+          "voice_id": "HuyenTrang"
+        }
+      ]
+    },
+    "fr": {
+      "male": [
+        {
+          "elevenlabs_voice_id": "a5n9pJUnAhX4fn7lx3uo",
+          "name": "Martin Dupont Intime",
+          "gender": "male",
+          "voice": "neural",
+          "language_code": "fr-FR",
+          "provider": "elevenlabs",
+          "accent": "standard",
+          "user_count": 102001,
+          "voice_id": "Martin Dupont Intime"
+        }
+      ],
+      "female": [
+        {
+          "elevenlabs_voice_id": "McVZB9hVxVSk3Equu8EH",
+          "name": "Audrey",
+          "gender": "female",
+          "voice": "neural",
+          "language_code": "fr-FR",
+          "provider": "elevenlabs",
+          "accent": "standard",
+          "user_count": 54803,
+          "voice_id": "Audrey"
+        }
+      ]
+    },
+    "es": {
+      "male": [
+        {
+          "elevenlabs_voice_id": "Nh2zY9kknu6z4pZy6FhD",
+          "name": "David Martin - 1",
+          "gender": "male",
+          "voice": "neural",
+          "language_code": "es-ES",
+          "provider": "elevenlabs",
+          "accent": "standard",
+          "user_count": 353597,
+          "voice_id": "David Martin - 1"
+        }
+      ],
+      "female": [
+        {
+          "elevenlabs_voice_id": "KHCvMklQZZo0O30ERnVn",
+          "name": "Sara Martin - 1",
+          "gender": "female",
+          "voice": "neural",
+          "language_code": "es-ES",
+          "provider": "elevenlabs",
+          "accent": "standard",
+          "user_count": 142587,
+          "voice_id": "Sara Martin - 1"
+        }
+      ]
+    },
+    "ja": {
+      "male": [
+        {
+          "elevenlabs_voice_id": "Mv8AjrYZCBkdsmDHNwcB",
+          "name": "Ishibashi - Strong Japanese Male Voice",
+          "gender": "male",
+          "voice": "neural",
+          "language_code": "ja-JP",
+          "provider": "elevenlabs",
+          "accent": "standard",
+          "user_count": 18144,
+          "voice_id": "Ishibashi - Strong Japanese Male Voice"
+        }
+      ],
+      "female": [
+        {
+          "elevenlabs_voice_id": "8EkOjt4xTPGMclNlh1pk",
+          "name": "Morioki",
+          "gender": "female",
+          "voice": "neural",
+          "language_code": "ja-JP",
+          "provider": "elevenlabs",
+          "accent": "standard",
+          "user_count": 13031,
+          "voice_id": "Morioki"
+        }
+      ]
+    },
+    "ko": {
+      "male": [
+        {
+          "elevenlabs_voice_id": "ZJCNdZEjYwkOElxugmW2",
+          "name": "HYUK ",
+          "gender": "male",
+          "voice": "neural",
+          "language_code": "ko-KR",
+          "provider": "elevenlabs",
+          "accent": "seoul",
+          "user_count": 58641,
+          "voice_id": "HYUK "
+        }
+      ],
+      "female": [
+        {
+          "elevenlabs_voice_id": "z6Kj0hecH20CdetSElRT",
+          "name": "Jennie",
+          "gender": "female",
+          "voice": "neural",
+          "language_code": "ko-KR",
+          "provider": "elevenlabs",
+          "accent": "seoul",
+          "user_count": 11991,
+          "voice_id": "Jennie"
+        }
+      ]
+    },
+    "it-it-standard": {
+      "male": [
+        {
+          "elevenlabs_voice_id": "UlwxMDtxqMDYmG6pk2q6",
+          "name": "Luca Brasi Gentile",
+          "gender": "male",
+          "voice": "neural",
+          "language_code": "it-IT",
+          "provider": "elevenlabs",
+          "accent": "standard",
+          "user_count": 22181,
+          "voice_id": "Luca Brasi Gentile"
+        }
+      ],
+      "female": [
+        {
+          "elevenlabs_voice_id": "fQmr8dTaOQq116mo2X7F",
+          "name": "Samanta  - Warm Italian voice",
+          "gender": "female",
+          "voice": "neural",
+          "language_code": "it-IT",
+          "provider": "elevenlabs",
+          "accent": "standard",
+          "user_count": 6002,
+          "voice_id": "Samanta  - Warm Italian voice"
+        }
+      ]
+    },
+    "it": {
+      "male": [
+        {
+          "elevenlabs_voice_id": "UlwxMDtxqMDYmG6pk2q6",
+          "name": "Luca Brasi Gentile",
+          "gender": "male",
+          "voice": "neural",
+          "language_code": "it-IT",
+          "provider": "elevenlabs",
+          "accent": "standard",
+          "user_count": 22181,
+          "voice_id": "Luca Brasi Gentile"
+        }
+      ],
+      "female": [
+        {
+          "elevenlabs_voice_id": "fQmr8dTaOQq116mo2X7F",
+          "name": "Samanta  - Warm Italian voice",
+          "gender": "female",
+          "voice": "neural",
+          "language_code": "it-IT",
+          "provider": "elevenlabs",
+          "accent": "standard",
+          "user_count": 6002,
+          "voice_id": "Samanta  - Warm Italian voice"
+        }
+      ]
+    },
+    "id-id-standard": {
+      "male": [
+        {
+          "elevenlabs_voice_id": "RWiGLY9uXI70QL540WNd",
+          "name": "Putra",
+          "gender": "male",
+          "voice": "neural",
+          "language_code": "id-ID",
+          "provider": "elevenlabs",
+          "accent": "standard",
+          "user_count": 330577,
+          "voice_id": "Putra"
+        }
+      ],
+      "female": [
+        {
+          "elevenlabs_voice_id": "iWydkXKoiVtvdn4vLKp9",
+          "name": "Cahaya",
+          "gender": "female",
+          "voice": "neural",
+          "language_code": "id-ID",
+          "provider": "elevenlabs",
+          "accent": "standard",
+          "user_count": 35978,
+          "voice_id": "Cahaya"
+        }
+      ]
+    },
+    "id": {
+      "male": [
+        {
+          "elevenlabs_voice_id": "RWiGLY9uXI70QL540WNd",
+          "name": "Putra",
+          "gender": "male",
+          "voice": "neural",
+          "language_code": "id-ID",
+          "provider": "elevenlabs",
+          "accent": "standard",
+          "user_count": 330577,
+          "voice_id": "Putra"
+        }
+      ],
+      "female": [
+        {
+          "elevenlabs_voice_id": "iWydkXKoiVtvdn4vLKp9",
+          "name": "Cahaya",
+          "gender": "female",
+          "voice": "neural",
+          "language_code": "id-ID",
+          "provider": "elevenlabs",
+          "accent": "standard",
+          "user_count": 35978,
+          "voice_id": "Cahaya"
+        }
+      ]
+    }
+  }

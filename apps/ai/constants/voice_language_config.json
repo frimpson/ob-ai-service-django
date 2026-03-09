@@ -1,0 +1,655 @@
+{
+  "da": {
+    "female": [
+      {
+        "voice_id": "Naja",
+        "name": "Naja",
+        "gender": "female",
+        "neural_voice": false,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "standard",
+        "provider": "polly"
+      },
+      {
+        "voice_id": "Sofie",
+        "name": "Sofie",
+        "gender": "female",
+        "neural_voice": true,
+        "standard_voice": false,
+        "long_form_voice": false,
+        "engine": "neural",
+        "provider": "polly"
+      }
+    ],
+    "male": [
+      {
+        "voice_id": "Mads",
+        "name": "Mads",
+        "gender": "male",
+        "neural_voice": false,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "standard",
+        "provider": "polly"
+      }
+    ]
+  },
+  "nl": {
+    "female": [
+      {
+        "voice_id": "Lisa",
+        "name": "Lisa",
+        "gender": "female",
+        "neural_voice": true,
+        "standard_voice": false,
+        "long_form_voice": false,
+        "engine": "neural",
+        "provider": "polly"
+      },
+      {
+        "voice_id": "Laura",
+        "name": "Laura",
+        "gender": "female",
+        "neural_voice": true,
+        "standard_voice": false,
+        "long_form_voice": false,
+        "engine": "neural",
+        "provider": "polly"
+      }
+    ],
+    "male": [
+      {
+        "voice_id": "Ruben",
+        "name": "Ruben",
+        "gender": "male",
+        "neural_voice": false,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "standard",
+        "provider": "polly"
+      }
+    ]
+  },
+  "en": {
+    "female": [
+      {
+        "voice_id": "Joanna",
+        "name": "Joanna",
+        "gender": "female",
+        "neural_voice": true,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "neural",
+        "provider": "polly"
+      },
+      {
+        "voice_id": "Emma",
+        "name": "Emma",
+        "gender": "female",
+        "neural_voice": true,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "neural",
+        "provider": "polly"
+      },
+      {
+        "voice_id": "Kajal",
+        "name": "Kajal",
+        "gender": "female",
+        "neural_voice": true,
+        "standard_voice": false,
+        "long_form_voice": false,
+        "engine": "neural",
+        "provider": "polly"
+      },
+      {
+        "voice_id": "Aditi",
+        "name": "Aditi",
+        "gender": "female",
+        "neural_voice": false,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "standard",
+        "provider": "polly"
+      },
+      {
+        "voice_id": "Jasmine",
+        "name": "Jasmine",
+        "gender": "female",
+        "neural_voice": true,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "neural",
+        "provider": "polly"
+      },
+      {
+        "voice_id": "Raveena",
+        "name": "Raveena",
+        "gender": "female",
+        "neural_voice": false,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "standard",
+        "provider": "polly"
+      },
+      
+      {
+        "voice_id": "Kendra",
+        "name": "Kendra",
+        "gender": "female",
+        "neural_voice": true,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "neural",
+        "provider": "polly"
+      },
+      {
+        "voice_id": "Kimberly",
+        "name": "Kimberly",
+        "gender": "female",
+        "neural_voice": true,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "neural",
+        "provider": "polly"
+      },
+      {
+        "voice_id": "Salli",
+        "name": "Salli",
+        "gender": "female",
+        "neural_voice": true,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "neural",
+        "provider": "polly"
+      }
+    ],
+    "male": [
+      {
+        "voice_id": "Matthew",
+        "name": "Matthew",
+        "gender": "male",
+        "neural_voice": true,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "neural",
+        "provider": "polly"
+      },
+      {
+        "voice_id": "Arthur",
+        "name": "Arthur",
+        "gender": "male",
+        "neural_voice": true,
+        "standard_voice": false,
+        "long_form_voice": false,
+        "engine": "neural",
+        "provider": "polly"
+      },
+      {
+        "voice_id": "Justin",
+        "name": "Justin",
+        "gender": "male",
+        "neural_voice": true,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "neural",
+        "provider": "polly"
+      },
+      {
+        "voice_id": "Joey",
+        "name": "Joey",
+        "gender": "male",
+        "neural_voice": true,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "neural",
+        "provider": "polly"
+      },
+      {
+        "voice_id": "Kevin",
+        "name": "Kevin",
+        "gender": "male",
+        "neural_voice": true,
+        "standard_voice": false,
+        "long_form_voice": false,
+        "engine": "neural",
+        "provider": "polly"
+      },
+      {
+        "voice_id": "Stephen",
+        "name": "Stephen",
+        "gender": "male",
+        "neural_voice": true,
+        "standard_voice": false,
+        "long_form_voice": false,
+        "engine": "neural",
+        "provider": "polly"
+      }
+    ]
+  },
+  "fr": {
+    "female": [
+      {
+        "voice_id": "Celine",
+        "name": "Celine",
+        "gender": "female",
+        "neural_voice": false,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "standard",
+        "provider": "polly"
+      },
+      {
+        "voice_id": "Lea",
+        "name": "Lea",
+        "gender": "female",
+        "neural_voice": true,
+        "standard_voice": false,
+        "long_form_voice": false,
+        "engine": "neural",
+        "provider": "polly"
+      }
+    ],
+    "male": [
+      {
+        "voice_id": "Mathieu",
+        "name": "Mathieu",
+        "gender": "male",
+        "neural_voice": false,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "standard",
+        "provider": "polly"
+      },
+      {
+        "voice_id": "Remi",
+        "name": "Remi",
+        "gender": "male",
+        "neural_voice": true,
+        "standard_voice": false,
+        "long_form_voice": false,
+        "engine": "neural",
+        "provider": "polly"
+      }
+    ]
+  },
+  "de": {
+    "female": [
+      {
+        "voice_id": "Marlene",
+        "name": "Marlene",
+        "gender": "female",
+        "neural_voice": false,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "standard",
+        "provider": "polly"
+      },
+      {
+        "voice_id": "Vicki",
+        "name": "Vicki",
+        "gender": "female",
+        "neural_voice": true,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "neural",
+        "provider": "polly"
+      }
+    ],
+    "male": [
+      {
+        "voice_id": "Hans",
+        "name": "Hans",
+        "gender": "male",
+        "neural_voice": false,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "standard",
+        "provider": "polly"
+      },
+      {
+        "voice_id": "Daniel",
+        "name": "Daniel",
+        "gender": "male",
+        "neural_voice": true,
+        "standard_voice": false,
+        "long_form_voice": false,
+        "engine": "neural",
+        "provider": "polly"
+      }
+    ]
+  },
+  "is": {
+    "female": [
+      {
+        "voice_id": "Dora",
+        "name": "Dora",
+        "gender": "female",
+        "neural_voice": false,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "standard",
+        "provider": "polly"
+      }
+    ],
+    "male": [
+      {
+        "voice_id": "Karl",
+        "name": "Karl",
+        "gender": "male",
+        "neural_voice": false,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "standard",
+        "provider": "polly"
+      }
+    ]
+  },
+  "it": {
+    "female": [
+      {
+        "voice_id": "Carla",
+        "name": "Carla",
+        "gender": "female",
+        "neural_voice": false,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "standard",
+        "provider": "polly"
+      },
+      {
+        "voice_id": "Bianca",
+        "name": "Bianca",
+        "gender": "female",
+        "neural_voice": true,
+        "standard_voice": false,
+        "long_form_voice": false,
+        "engine": "neural",
+        "provider": "polly"
+      }
+    ],
+    "male": [
+      {
+        "voice_id": "Giorgio",
+        "name": "Giorgio",
+        "gender": "male",
+        "neural_voice": false,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "standard",
+        "provider": "polly"
+      },
+      {
+        "voice_id": "Adriano",
+        "name": "Adriano",
+        "gender": "male",
+        "neural_voice": true,
+        "standard_voice": false,
+        "long_form_voice": false,
+        "engine": "neural",
+        "provider": "polly"
+      }
+    ]
+  },
+  "ja": {
+    "female": [
+      {
+        "voice_id": "Mizuki",
+        "name": "Mizuki",
+        "gender": "female",
+        "neural_voice": false,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "standard",
+        "provider": "polly"
+      },
+      {
+        "voice_id": "Tomoko",
+        "name": "Tomoko",
+        "gender": "female",
+        "neural_voice": true,
+        "standard_voice": false,
+        "long_form_voice": false,
+        "engine": "neural",
+        "provider": "polly"
+      },
+      {
+        "voice_id": "Kazuha",
+        "name": "Kazuha",
+        "gender": "female",
+        "neural_voice": true,
+        "standard_voice": false,
+        "long_form_voice": false,
+        "engine": "neural",
+        "provider": "polly"
+      }
+    ],
+    "male": [
+      {
+        "voice_id": "Takumi",
+        "name": "Takumi",
+        "gender": "male",
+        "neural_voice": true,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "neural",
+        "provider": "polly"
+      }
+    ]
+  },
+  "pl": {
+    "female": [
+      {
+        "voice_id": "Ewa",
+        "name": "Ewa",
+        "gender": "female",
+        "neural_voice": false,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "standard",
+        "provider": "polly"
+      },
+      {
+        "voice_id": "Maja",
+        "name": "Maja",
+        "gender": "female",
+        "neural_voice": false,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "standard",
+        "provider": "polly"
+      },
+      {
+        "voice_id": "Ola",
+        "name": "Ola",
+        "gender": "female",
+        "neural_voice": true,
+        "standard_voice": false,
+        "long_form_voice": false,
+        "engine": "neural",
+        "provider": "polly"
+      }
+    ],
+    "male": [
+      {
+        "voice_id": "Jacek",
+        "name": "Jacek",
+        "gender": "male",
+        "neural_voice": false,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "standard",
+        "provider": "polly"
+      },
+      {
+        "voice_id": "Jan",
+        "name": "Jan",
+        "gender": "male",
+        "neural_voice": false,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "standard",
+        "provider": "polly"
+      }
+    ]
+  },
+  "pt": {
+    "female": [
+      {
+        "voice_id": "Camila",
+        "name": "Camila",
+        "gender": "female",
+        "neural_voice": false,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "standard",
+        "provider": "polly"
+      },
+      {
+        "voice_id": "Vitoria",
+        "name": "Vitoria",
+        "gender": "female",
+        "neural_voice": true,
+        "standard_voice": false,
+        "long_form_voice": false,
+        "engine": "neural",
+        "provider": "polly"
+      },
+      {
+        "voice_id": "Ines",
+        "name": "Ines",
+        "gender": "female",
+        "neural_voice": true,
+        "standard_voice": false,
+        "long_form_voice": false,
+        "engine": "neural",
+        "provider": "polly"
+      }
+    ],
+    "male": [
+      {
+        "voice_id": "Ricardo",
+        "name": "Ricardo",
+        "gender": "male",
+        "neural_voice": false,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "standard",
+        "provider": "polly"
+      },
+      {
+        "voice_id": "Thiago",
+        "name": "Thiago",
+        "gender": "male",
+        "neural_voice": true,
+        "standard_voice": false,
+        "long_form_voice": false,
+        "engine": "neural",
+        "provider": "polly"
+      },
+      {
+        "voice_id": "Cristiano",
+        "name": "Cristiano",
+        "gender": "male",
+        "neural_voice": false,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "standard",
+        "provider": "polly"
+      }
+    ]
+  },
+  "ru": {
+    "female": [
+      {
+        "voice_id": "Tatyana",
+        "name": "Tatyana",
+        "gender": "female",
+        "neural_voice": false,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "standard",
+        "provider": "polly"
+      }
+    ],
+    "male": [
+      {
+        "voice_id": "Maxim",
+        "name": "Maxim",
+        "gender": "male",
+        "neural_voice": false,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "standard",
+        "provider": "polly"
+      }
+    ]
+  },
+  "es": {
+    "female": [
+      {
+        "voice_id": "Conchita",
+        "name": "Conchita",
+        "gender": "female",
+        "neural_voice": false,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "standard",
+        "provider": "polly"
+      },
+      {
+        "voice_id": "Lucia",
+        "name": "Lucia",
+        "gender": "female",
+        "neural_voice": true,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "neural",
+        "provider": "polly"
+      },
+      {
+        "voice_id": "Mia",
+        "name": "Mia",
+        "gender": "female",
+        "neural_voice": true,
+        "standard_voice": false,
+        "long_form_voice": false,
+        "engine": "neural",
+        "provider": "polly"
+      }
+    ],
+    "male": [
+      {
+        "voice_id": "Enrique",
+        "name": "Enrique",
+        "gender": "male",
+        "neural_voice": false,
+        "standard_voice": true,
+        "long_form_voice": false,
+        "engine": "standard",
+        "provider": "polly"
+      },
+      {
+        "voice_id": "Sergio",
+        "name": "Sergio",
+        "gender": "male",
+        "neural_voice": true,
+        "standard_voice": false,
+        "long_form_voice": false,
+        "engine": "neural",
+        "provider": "polly"
+      },
+      {
+        "voice_id": "Andres",
+        "name": "Andres",
+        "gender": "male",
+        "neural_voice": true,
+        "standard_voice": false,
+        "long_form_voice": false,
+        "engine": "neural",
+        "provider": "polly"
+      }
+    ]
+  }
+}

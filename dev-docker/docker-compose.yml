@@ -1,0 +1,18 @@
+services:
+  django-ai-dev:
+    build:
+      context: ..
+      dockerfile: dev-docker/Dockerfile
+    container_name: django-ai-dev
+    working_dir: /app
+    volumes:
+      - ..:/app
+    ports:
+      - "8000:8000"
+    command: python manage.py runserver 0.0.0.0:8000
+    networks:
+      - immersio-dev-net
+
+networks:
+  immersio-dev-net:
+    external: true

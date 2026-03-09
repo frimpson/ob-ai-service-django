@@ -1,0 +1,28 @@
+line-length = 100
+preview = true
+
+[lint]
+select = [
+  "E",
+  "F",
+  "B",
+  "I",
+]
+ignore = [
+  "E203",
+  "E501",
+]
+
+[lint.per-file-ignores]
+"tests/**/*" = ["B011"]
+
+[format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "lf"
+
+[isort]
+known-first-party = ["apps", "root", "utils"]
+force-sort-within-sections = true
+
+
